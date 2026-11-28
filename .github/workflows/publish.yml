@@ -37,7 +37,7 @@ jobs:
         working-directory: vendor/marimo
         run: |
           pnpm install --frozen-lockfile
-          pnpm --filter @marimo-team/frontend build:elements
+          pnpm turbo build:elements --filter @marimo-team/frontend
           mkdir -p marimo/_static
           cp -R frontend/dist/elements marimo/_static/elements
 
