@@ -1,27 +1,27 @@
 import marimo
 
-__generated_with = "0.17.6"
+__generated_with = "0.19.9"
 app = marimo.App(width="medium")
 
 with app.setup(hide_code=True):
     from pathlib import Path
-    from jinja2 import Environment, FileSystemLoader
 
     import academic
     import ascii
     import digestion
+    import distil
     import journals
     import lambda_calc
     import love_typst
     import marimo as mo
+    import media_test
     import minimal_design
     import rubiks
+    import sketchy
+    from jinja2 import Environment, FileSystemLoader
 
-    from here import Embed, PATH_MARKUP
-
-    # Setup Jinja2 environment
-    jinja_env = Environment(loader=FileSystemLoader(PATH_MARKUP))
-    template = jinja_env.get_template("template.jinja")
+    from here import PATH_MARKUP, Embed
+    from here.build import build_site
 
     def page_():
         return Embed(
@@ -37,51 +37,30 @@ with app.setup(hide_code=True):
                 academic.page_(),
                 lambda_calc.page_(),
                 digestion.page_(),
+                distil.page_(),
+                sketchy.page_(),
+                media_test.page_(),
             ],
             url="index.html",
         )
 
     def generate_website():
+        """Build the static site from `marimo export session` snapshots. Only
+        reachable via `uv run pages/home.py`: marimo never runs the
+        `__main__` guard, so this can't recurse into itself."""
         dest = Path(__file__).parent.parent / "web"
         dest.mkdir(exist_ok=True)
-        root = page_()
-
-        # Render all children with standard template (not home)
-        for state in root._execute_children():
-            html_content = template.render(
-                title=state.title,
-                name=state.path_name,
-                content=state.content,
-                home_page_url="/index.html",
-                is_home=False,
-                python_content_encoded=state.python_content_encoded,
-                python_filename=state.path_name,
-                python_content_for_marimo=state.python_content_for_marimo,
-            )
-            with open(dest / state.url, "w") as f:
-                f.write(html_content)
-
-        # Render home page with is_home=True
-        home_state = root._execute_notebook(root.python_content, hash(root))
-        html_content = template.render(
-            title=home_state.title,
-            name=home_state.path_name,
-            content=home_state.content,
-            home_page_url="/index.html",
-            is_home=True,
-            python_content_encoded=home_state.python_content_encoded,
-            python_filename=home_state.path_name,
-            python_content_for_marimo=home_state.python_content_for_marimo,
+        template = Environment(loader=FileSystemLoader(PATH_MARKUP)).get_template(
+            "template.jinja"
         )
-        with open(dest / home_state.url, "w") as f:
-            f.write(html_content)
-
-
-@app.cell
-def _():
-    IN_THE_MATRIX = False
-    return (IN_THE_MATRIX,)
-
+        no_table_tools = {
+            f"data-{name}": "false"
+            for name in ("show-search", "show-download", "show-column-explorer")
+        }
+        written = build_site(
+            page_(), template, dest, attributes={"marimo-table": no_table_tools}
+        )
+        print(f"wrote {len(written)} pages")
 
 @app.cell
 def _():
@@ -159,20 +138,17 @@ def _():
     return
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
-    mo.md(r"""
-    # The secret sauce
-    """)
+    media_test.page_()
     return
 
 
 @app.cell
-def _(IN_THE_MATRIX):
-    if not mo.running_in_notebook() and not IN_THE_MATRIX:
-        generate_website()
+def _():
+    distil.page_()
     return
 
 
 if __name__ == "__main__":
-    app.run()
+    generate_website()

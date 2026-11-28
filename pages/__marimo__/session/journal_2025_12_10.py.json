@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.23.14",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "90f55f2efe39c8ebde82e7ec1471590e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "395c2eccce97a19a956cbcc2dc96642a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"the-beginning\">The beginning</h1>\n<span class=\"paragraph\">Ok, let's do this.</span>\n<span class=\"paragraph\">This is my first note in what may become a long series of posts in on <a href=\"[[Home]]\">My blog</a> .</span>\n<span class=\"paragraph\">I wanted to do that for a long time, but never actually committed. Now is the time.</span>\n<span class=\"paragraph\">There are a few reasons why I decided to invest time into this seemingly needless project. Here are a few:</span>\n<ul>\n<li>because I like to write</li>\n<li>because I'm not that bad at writing</li>\n<li>because I need to write</li>\n<li>because <a href=\"http://www.madore.org/~david/weblog/\" rel=\"noopener noreferrer\" target=\"_blank\">D.M</a> is my hero</li>\n<li>because not having a great reason to do a thing is not a great reason to not do the thing</li>\n<li>to write better english</li>\n<li>because if the habit sticks, my dopamine machinery will make this activity even more enjoyable than watching youtube</li>\n<li>because people may actually learn a thing or two by reading my blog</li>\n<li>because writing a rant about stuff you are frustrated about is the best way to make the frustration fade away</li>\n<li>because I am lucky enough to have a computer, ten fingers, and a brain to do it</li>\n<li>because the internet is currently being collapsing under a pile of AI slop, and #NoBullshit #NoAI #MadeByHuman stuff is becoming something precious. At least my near geek friends will appreciate that.</li>\n<li>because I recently overcame a health issue that was slowly eating a large part of my life, and I want to celebrate it. I will certainly write something about it in the future.</li>\n<li>because it's December ! Everyone is doing a king of advent calendar (whether it be chocolate, photos, advent of code ...). Too bad I did not start at 1th December though. But clearly late now is better than maybe on time later</li>\n</ul>\n<span class=\"paragraph\">Don't expect anything. Or do, who am I to say you not to.</span>\n<span class=\"paragraph\">That's all for today. Bye !</span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

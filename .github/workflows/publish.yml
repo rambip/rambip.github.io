@@ -18,14 +18,37 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: vendor/marimo/package.json
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: vendor/marimo/pnpm-lock.yaml
+
+      # The fork's `marimo/_static` is not in git: build the elements bundle
+      # that `here.build` copies into the site.
+      - name: Build marimo elements
+        working-directory: vendor/marimo
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm --filter @marimo-team/frontend build:elements
+          mkdir -p marimo/_static
+          cp -R frontend/dist/elements marimo/_static/elements
 
       - uses: astral-sh/setup-uv@v4
 
-      - name: Run script
-        run: uv run pages/home.py
-
       - name: Copy assets
-        run: cp -r assets web/assets
+        run: mkdir -p web && cp -r assets web/assets
+
+      # Renders the committed session snapshots; fails if one is stale.
+      - name: Build site
+        run: uv run pages/home.py
 
       - uses: actions/upload-pages-artifact@v3
         with:

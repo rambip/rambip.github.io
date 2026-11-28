@@ -9,7 +9,6 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "altair>=5.5.0",
-    "cachier>=4.1.0",
     "curryparty>=0.4.3",
     "dotenv>=0.9.9",
     "jinja2>=3.1.6",
@@ -18,10 +17,14 @@ dependencies = [
     "markdown>=3.10",
     "micropip>=0.11.0",
     "numpy>=2.3.4",
+    "onnxruntime>=1.24.2",
     "plotly>=6.4.0",
     "polars>=1.35.1",
     "pygments>=2.19.2",
     "requests>=2.32.5",
+    "scikit-learn>=1.6.1",
+    "sketchy-svg>=0.2.7",
+    "sketchy>=1.0.1",
     "typst>=0.14.1",
     "vye-svgbob>=0.1.4",
 ]
@@ -29,6 +32,9 @@ dependencies = [
 [build-system]
 requires = ["uv_build>=0.9.7,<0.10.0"]
 build-backend = "uv_build"
+
+[tool.uv.sources]
+marimo = { path = "vendor/marimo", editable = true }
 
 [dependency-groups]
 dev = [

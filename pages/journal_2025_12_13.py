@@ -1,20 +1,18 @@
-
 import marimo
+
 app = marimo.App(width="medium")
 with app.setup(hide_code=True):
     import marimo as mo
-    
+
     def page_():
         from here import Embed
+
         return Embed(__file__, globals()["app"], "", [])
 
-    import love_typst
-    sandwiches = love_typst.sandwiches()
-      
 
 @app.cell(hide_code=True)
 def _():
-    mo.md(rf"""
+    mo.md(r"""
 
 
 # Sandwiches
@@ -128,12 +126,4 @@ We will be interested in the following quantities:
 - The number of $2-dimensional components of the core, $C_2$
 
 The signature of the sandwich is defined as $(C_0, C_1, C_2)$
-
-Let's see a few examples:
-- { sandwiches[0] }
-- For the toast, there is one single vector tangent to salad (denoted in blue), so the core is a single point on the sphere. Thus, its signature is $(1, 0, 0)$
-- { sandwiches[1] }
-- For the croque-monsieur, the core made up of 2 points. The signature is $(2, 0, 0)$
--
--
 """)

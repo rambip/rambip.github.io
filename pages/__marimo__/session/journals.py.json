@@ -1,0 +1,230 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.23.14",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "20e58ad4b83695c86fec9181a863abbf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "a2d31bb309c614bf6f8a0e6a2106ff9a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_10.py.html\"># The beginning</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "795d97b2598f2b3db3f314bfca3c2bd3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_11.py.html\"># #OpenSource part 1: The AHAH moment</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "a305d05589ba38d9864ada91829d208b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_12.py.html\"># Bullet points</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "f5de258bccf003bb673ff664522dedae",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_13.py.html\"></a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "fe44dead126289b03a327dd79d6d6205",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_14.py.html\"># Fix yourself, then the world</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "177f1bbbb70bbcc5bad4581176c16e95",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_15.py.html\"># Go hug a tree</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "eb1005f8229ca7e54aff7192e37a3292",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_16.py.html\"># Debugging: Learning things the hard way</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "48329e89ca305182ecf142109d05eec1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_17.py.html\"># La Louve</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "1d59daaa5d8be4741d5fdae90b0708f7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_18.py.html\"># Tong twisters</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "84813307778cfa06e3ea331654969615",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_19.py.html\"># Written by hand</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "2583a8d81626e00f5abd6864d3f212d1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_20.py.html\"># Sick sucks</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "d4f17a56d3c99cbd8c099a8c759bf2d0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_21.py.html\"># Nonsense</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "2388f83c17acc4a5d5961dcae0ea379b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_22.py.html\"># Rush</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "9b2e90e84abfa707312d3a5baca8808b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2025_12_26.py.html\"># Me and AI, a short summary</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "4f4607ba2d5abca6f925478df61ddc76",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2026_01_01.py.html\"># My new year Theme</a>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "17bdac8080c3cd6416107e9ab9f0c860",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<a href=\"/journal_2026_01_05.py.html\"># Vous reprendrez bien un peu de No\u00ebl ?</a>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

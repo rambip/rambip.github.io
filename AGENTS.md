@@ -21,40 +21,33 @@ Personal website built entirely from **marimo notebooks** to share interactive c
 The deliberate pun lets notebooks do `from here import stuff`. It provides:
 
 **Classes:**
-- `Embed(path, app, title, children, url, include)` - Wraps notebook for execution
-  - Executes and caches notebook state (using `cachier` → `.cache/`)
-  - Can execute self, all children, or just children
-- `NotebookState` - Cached execution result before rendering
-  - Contains: title, url, code, outputs, python content
-  - Can render to HTML with template
+- `Embed(path, app, title, children, url, include)` - A page's place in the site: title, url, children
+  - `python_content`: the source offered for download / "open in marimo"
 
 **Utilities:**
 - `me()` - Personal info
 - `asset(path)` - Load media assets
-- Path constants: `PATH_WEB`, `PATH_PAGES`, `PATH_ASSETS`, `PATH_MARKUP`
+- Path constants: `PATH_PAGES`, `PATH_ASSETS`, `PATH_MARKUP`
+- `here.build.build_site(root, template, dest)` - Render the `Embed` tree to HTML
 
-**Design:** Small API surface, separation of execution (cached) vs rendering (not cached), composable notebook trees.
+**Design:** Small API surface. Execution belongs to marimo (`marimo export session`), rendering to `here.build`.
 
 ## Build Process
 
 **Run:** `mise run build` (see `mise.toml` for task definitions)
 
 **Flow:**
-1. `mise run build` executes `pages/home.py` using `uv run`
-2. `home.py` imports all page modules and creates an `Embed` tree with children
-3. For each child notebook:
-   - Execute notebook with marimo's AppScriptRunner
-   - Capture code outputs and stdout
-   - Cache result by content hash (`.cache/` directory)
-   - Return `NotebookState` object
-4. For each `NotebookState`:
-   - Load Jinja2 template from `markup/`
-   - Pass notebook data + context flags to template
-   - Render final HTML
-   - Write to `web/` directory
-5. Home page rendered last with special context (different navbar)
+1. `marimo export session pages` runs each notebook and saves its outputs to
+   `pages/__marimo__/session/<name>.py.json`. Up-to-date snapshots are skipped.
+2. `uv run pages/home.py` builds the `Embed` tree and calls `build_site`, which for each page:
+   - Reads code + outputs with `marimo.snapshot.load` (nothing is executed; a stale snapshot is an error)
+   - Renders `markup/template.jinja` and writes to `web/`
+3. marimo's elements bundle (`marimo-elements.js`) is copied to `web/assets/marimo/`.
 
-**Cache:** Changing templates only re-renders. Changing notebook code re-executes. Clear cache: `rm -rf .cache`
+**Re-run a page:** `marimo export session --force-overwrite pages/<page>.py`
+
+**Fork:** `vendor/marimo` is the fork (branch `website-outputs`) that adds
+`marimo.snapshot` and the elements bundle (`pnpm build:elements` in `frontend/`).
 
 ## uv
 

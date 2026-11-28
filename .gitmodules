@@ -1,0 +1,4 @@
+[submodule "vendor/marimo"]
+	path = vendor/marimo
+	url = https://github.com/rambip/marimo.git
+	branch = website-outputs

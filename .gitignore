@@ -6,7 +6,9 @@ dist/
 wheels/
 *.egg-info
 web
-__marimo__
+# Session snapshots are committed: CI renders them without running notebooks.
+**/__marimo__/*
+!pages/__marimo__/session/
 archive
 .env
 
@@ -15,3 +17,5 @@ archive
 
 .cache
 .zed
+
+post_layout_draft.html
