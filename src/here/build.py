@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import html
+import json
 import shutil
 from collections.abc import Mapping, Sequence
 from html.parser import HTMLParser
@@ -108,9 +109,48 @@ def _output_html(cell: marimo.snapshot.Cell) -> str | None:
     return None
 
 
+def _model_scripts(notebook: marimo.snapshot.Notebook, outputs: str, dest: Path) -> str:
+    """Embed the widget models `outputs` use, copying their files to `dest`.
+
+    Widgets reference child models (e.g. a layout) as `IPY_MODEL_<id>`
+    in their state, so the references are followed.
+    """
+    models = notebook.models
+    pending = [i for i in models if i in outputs]
+    used: dict[str, str] = {}
+    while pending:
+        model_id = pending.pop()
+        if model_id in used:
+            continue
+        state = json.dumps(models[model_id]["state"])
+        used[model_id] = state
+        pending += [i for i in models if i in state]
+
+    def publish(name: str) -> str:
+        # Saved files are named by content hash, so they can share a folder.
+        target = dest / "assets" / "widgets" / Path(name).name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(notebook.snapshot_path.parent / name, target)
+        return f"/assets/widgets/{target.name}"
+
+    scripts = []
+    for model_id in used:
+        model = dict(models[model_id])
+        model["buffers"] = [publish(b) for b in model["buffers"]]
+        if (spec := model["esm_spec"]) and "://" not in spec["url"]:
+            model["esm_spec"] = spec | {"url": publish(spec["url"])}
+        body = json.dumps(model).replace("</", "<\\/")
+        scripts.append(
+            '<script type="application/vnd.marimo.model+json" '
+            f'data-model-id="{model_id}">{body}</script>'
+        )
+    return "".join(scripts)
+
+
 def _render(
     page: Page,
     template: Template,
+    dest: Path,
     *,
     is_home: bool,
     attributes: Mapping[str, Mapping[str, str]],
@@ -134,12 +174,14 @@ def _render(
             if item["type"] == "stream" and item["name"] == "stdout"
         )
         content.append((code, output, stdout))
+    models = _model_scripts(notebook, "".join(o for _, o, _ in content if o), dest)
 
     source = page.python_content
     return template.render(
         title=page.title,
         name=page.path.name,
         content=content,
+        models=models,
         home_page_url="/index.html",
         is_home=is_home,
         python_content_encoded=base64.b64encode(source.encode()).decode(),
@@ -163,7 +205,7 @@ def build_site(
     for page in _pages(root):
         output = dest / page.url
         output.write_text(
-            _render(page, template, is_home=page is root, attributes=attributes)
+            _render(page, template, dest, is_home=page is root, attributes=attributes)
         )
         written.append(output)
     return written
