@@ -1,0 +1,34 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "450a36966c76c57b39cde2fd9173b1f7",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "a9bf8377a2584038de1c8b9ca4c50fc0",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"bullet-points\">Bullet points</h1>\n<span class=\"paragraph\">If you read the previous entries in my journal / blog post / thought dumping substrate, you probably noticed the way of writing is special.\nid:: 693c7d29-1968-4ae4-97d4-8f6ddf35e0fe</span>\n<ul>\n<li>It's probably not related to style, but to formatting</li>\n<li>You may find it very annoying<ul>\n<li>maybe even clunky to read</li>\n</ul>\n</li>\n<li>And you're probably wondering when the next item in this list will be.</li>\n</ul>\n<span class=\"paragraph\">This is a semi-deliberate choice. I decided to give a go to <a href=\"https://logseq.com/\" rel=\"noopener noreferrer\" target=\"_blank\">LogSeq</a>, a note-taking #OpenSource software that is built around the idea of \"blocks\". This mean that every content, every conceptual knowledge item is an item in a list. This allow to do funny things like linking to <a href=\"((693c7d29-1968-4ae4-97d4-8f6ddf35e0fe))\">other blocks</a>. That's completely overkill for a blog, and probably pointless. But I had to try to be sure. And <a href=\"https://oulipo.net/fr/oulipiens/o\" rel=\"noopener noreferrer\" target=\"_blank\">adding constraints</a> drives progress.</span>\n<ul>\n<li>As a side note, I implemented part of the blog generation logic by myself. So they are missing features, and I'm not sure I will have the time / motivation to implement linking blocks. I will probably write a post about how this blog generator works in the future.\nid:: 693c81cf-36f5-484e-a37a-881806f52a7c</li>\n</ul>\n<span class=\"paragraph\">So let's list some <strong>advantages</strong> of list items</span>\n<ul>\n<li>They are easy to display with html</li>\n<li>They can be nested recursively<ul>\n<li><div class=\"language-text highlight\"><pre><span></span><code>- They can be nested recursively (as deep as you want)\n\n        - They can be .. ok I think you got the point\n</code></pre></div></li>\n</ul>\n</li>\n<li>Because they are trees, they can represent a wide variety of data:<ul>\n<li><a href=\"https://en.wikipedia.org/wiki/Dendrogram\" rel=\"noopener noreferrer\" target=\"_blank\">Dendograms</a></li>\n<li>Typologies (classes and subclasses)</li>\n<li>folders</li>\n<li>very detailed tasklists</li>\n<li>\n<span class=\"paragraph\"><a href=\"https://en.wikipedia.org/wiki/Abstract_syntax_tree\" rel=\"noopener noreferrer\" target=\"_blank\">syntax trees</a></span>\n<div class=\"language-text highlight\"><pre><span></span><code>- example:\n\n        - because\n\n                - representing\n\n                        - item lists\n\n                        - trees\n\n                - being usefull\n\n                        - item lists\n\n                        - to\n\n                                - express\n\n                                        - unambiguously\n\n                                        - stuff\n\n                                                - grammatical\n</code></pre></div>\n</li>\n</ul>\n</li>\n<li>They force you to thing about structure first, content second</li>\n<li>They can even be numbered !<ul>\n<li>1) This makes you look serious</li>\n<li>2) This allows you to refer to previous points, which is more important than 1)</li>\n<li>3) But this can be a trap, because sometimes you realize a simple list would have been enough.</li>\n</ul>\n</li>\n<li>they are faster to type, and I have also noticed that they are easier to write than paragraphs when I'm brain-dead<ul>\n<li>talking about <a href=\"https://www.oulipo.net/fr/99-notes-preparatoires-aux-99-notes-preparatoires\" rel=\"noopener noreferrer\" target=\"_blank\">being brain dead</a> ...</li>\n</ul>\n</li>\n<li>They can be folded, which is <a href=\"https://ncase.me/nutshell/\" rel=\"noopener noreferrer\" target=\"_blank\">very powerful for explanations</a><ul>\n<li>\n<blockquote>\n<span class=\"paragraph\">You can even use them to add details to something you write, like a footnote ! That's a great pedagogical tool.</span>\n</blockquote>\n</li>\n</ul>\n</li>\n<li>They reflect the <a href=\"https://en.wikipedia.org/wiki/Dyck_language\" rel=\"noopener noreferrer\" target=\"_blank\">Dyck language</a>. Make what you want from this information.</li>\n</ul>\n<span class=\"paragraph\">And some <strong>drawbacks</strong>:</span>\n<ul>\n<li>Tree are less expressive than graphs<ul>\n<li>They can't handle cycles</li>\n<li>They can't handle repeating repeating content, see ((693c81cf-36f5-484e-a37a-881806f52a7c))</li>\n<li>They are directed. You can't have just 2 blocks that refer to each other like <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Walled_garden\" rel=\"noopener noreferrer\" target=\"_blank\">wikipedia pages</a></li>\n</ul>\n</li>\n<li>They can get very boring. If you sleepwalk into them. They kill narration and remove emotion. Here is an illustration:<ul>\n<li>List items can be boring</li>\n<li>In particular when they repeat</li>\n<li>In particular when they repeat</li>\n<li>When there is no connection</li>\n<li>When sentences are the same</li>\n<li>When there is no rythm</li>\n<li>They are boring as fuck</li>\n<li>You may need <a href=\"https://wooorm.com/write-music/\" rel=\"noopener noreferrer\" target=\"_blank\">this remedy</a></li>\n</ul>\n</li>\n<li>LLM love them. So you may LLMize yourself<ul>\n<li>I jailbroke myself LOL</li>\n<li>Wait, actually it is not what the user want. Let's re-think about the situation</li>\n<li>\n<span class=\"paragraph\">In conclusion, list items have advantages and drawbacks \u2014 You have to chose wisely when they should be used.</span>\n<div class=\"language-text highlight\"><pre><span></span><code>- https://kieranhealy.org/files/papers/fuck-nuance.pdf\n</code></pre></div>\n</li>\n</ul>\n</li>\n</ul>\n<span class=\"paragraph\">If you want even more discussion about \"outlines\" (another name for list item content), go read <a href=\"https://medium.com/@osk42/outlines-as-the-center-of-all-formats-0b56088eab32\" rel=\"noopener noreferrer\" target=\"_blank\">this blogpost from a friend of mine</a></span>\n<span class=\"paragraph\">Ok, I think I will stop there.</span>\n<ul>\n<li>Well, technically, you added a line after that \ud83e\udde0<ul>\n<li>Shut up !</li>\n</ul>\n</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

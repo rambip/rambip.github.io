@@ -2,3 +2,9 @@
 	path = vendor/marimo
 	url = https://github.com/rambip/marimo.git
 	branch = website-outputs
+[submodule "vendor/marimo-website-api"]
+	path = vendor/marimo-website-api
+	url = https://github.com/rambip/marimo-website-api.git
+[submodule "vendor/jack-sparse-row"]
+	path = vendor/jack-sparse-row
+	url = https://github.com/rambip/jack-sparse-row.git

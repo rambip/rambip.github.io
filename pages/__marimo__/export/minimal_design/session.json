@@ -1,0 +1,53 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "Hbol",
+   "code_hash": "ca5ed8880ee4ee70416b277a75bc1b1a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "MJUe",
+   "code_hash": "af25f7336f529e0d1339f9ab21eb1871",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "vblA",
+   "code_hash": "920be05cdfb2f422c0b4709d5d5d0c2e",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<iframe src='./@file/182567cdc5483b34d1c17123f5bdd172.pdf' style='border-radius: 4px;width: 100%;height: 70vh' frameborder='0'></iframe>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "bkHC",
+   "code_hash": "d41d8cd98f00b204e9800998ecf8427e",
+   "outputs": [],
+   "console": []
+  }
+ ]
+}

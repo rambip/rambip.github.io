@@ -1195,7 +1195,11 @@ def _():
 
 @app.cell
 def _(api_key, opinions, start):
-    mo.stop(not start.value, mo.md("- Select **Run the analysis** to call OpenRouter."))
+    # The site build runs with `--export`: no one is there to press the button.
+    mo.stop(
+        not (start.value or "export" in mo.cli_args()),
+        mo.md("- Select **Run the analysis** to call OpenRouter."),
+    )
     assert api_key, "Set OPENROUTER_API_KEY before running the analysis"
     short_opinions = opinions.filter(pl.col("length") < 100)
     assert len(short_opinions) >= 200

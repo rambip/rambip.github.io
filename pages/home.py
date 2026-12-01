@@ -23,6 +23,15 @@ with app.setup(hide_code=True):
     from here import PATH_MARKUP, Embed
     from here.build import build_site
 
+    # Runs on molab (GPU): its committed export is rendered, never re-run here,
+    # and a stale export fails the build.
+    JACK = Embed(
+        Path(__file__).parent.parent / "vendor/jack-sparse-row/notebook.py",
+        None,
+        "Jack Sparse-Row",
+        url="jack_sparse_row.html",
+    )
+
     def page_():
         return Embed(
             __file__,
@@ -40,6 +49,7 @@ with app.setup(hide_code=True):
                 distil.page_(),
                 sketchy.page_(),
                 media_test.page_(),
+                JACK,
             ],
             url="index.html",
         )

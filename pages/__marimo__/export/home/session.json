@@ -1,0 +1,190 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "e6d96ffd1b170277f0e7084f8b701382",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "30d266316c1ac44a7b5bf9621600d4d8",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "MJUe",
+   "code_hash": "c662fc4dbfeb15c8c1c8afb2ba20f51b",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"antonins-website\">Antonin's Website</h1>\n<span class=\"paragraph\">Hey ! It's me, Antonin @rambip</span>\n<span class=\"paragraph\">As you probably notice, this is not a very usual website. But I bet you will love it !</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "vblA",
+   "code_hash": "94bf4fddd31fa2268c9415c7a9a33fe4",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='vblA-0' random-id='0641da7d-e614-c586-24ad-708c77f45ae0'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;age&#92;&quot;:23,&#92;&quot;name&#92;&quot;:&#92;&quot;Antonin&#92;&quot;,&#92;&quot;alias&#92;&quot;:&#92;&quot;rambip&#92;&quot;,&#92;&quot;mail&#92;&quot;:&#92;&quot;antonin.peronnet@telecom-paris.fr&#92;&quot;}&#93;&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;age&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;name&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;alias&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;mail&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "bkHC",
+   "code_hash": "de65612502604b44f727287da33edd0d",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"the-stuff\">The stuff</h2></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "lEQa",
+   "code_hash": "92b679596b5e5afe769062e95413659b",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/journals.py.html\">My blogposts</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "PKri",
+   "code_hash": "ee0c7a61beb622c16aa4c8587a308432",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/rubiks.py.html\">Rubik's cube emulation in 10 lines of numpy</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Xref",
+   "code_hash": "c05ab20ee4f38afe7f17443ce7f16bef",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/ascii.py.html\">Ascii art !</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "SFPL",
+   "code_hash": "fba167dbfb5d11ce54d2f5721283ff4a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/lambda_calc.py.html\">Curryparty: a pinch of Lambda Calculus</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "BYtC",
+   "code_hash": "55f67df5b8ed2fc1af646056c00ce832",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/love_typst.py.html\">The greatest markup language</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "RGSE",
+   "code_hash": "5f83129ace27089c463585b8f5db7b5a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/academic.py.html\">Me in the working world</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Kclp",
+   "code_hash": "21de43c177e278b4835d11a5e592c77b",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/minimal_design.py.html\">My essay on minimalist design</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "emfo",
+   "code_hash": "129e6b8b1c977b5475dae3ccecb8ff60",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/media_test.py.html\">Static media test</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hstk",
+   "code_hash": "f41bdd9b82a26721ca32310cf6f811e2",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/distil.py.html\">Mapping public opinion with embeddings</a>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

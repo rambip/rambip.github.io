@@ -8,7 +8,7 @@ wheels/
 web
 # Session snapshots are committed: CI renders them without running notebooks.
 **/__marimo__/*
-!pages/__marimo__/session/
+!pages/__marimo__/export/
 archive
 .env
 

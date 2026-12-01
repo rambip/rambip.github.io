@@ -16,7 +16,7 @@ run = ".venv/bin/marimo edit . --no-token"
 [tasks.build]
 depends = ["sync", "copy-assets"]
 # Snapshots that are still up to date are skipped.
-run = ["uv run marimo export session --no-sandbox pages", "uv run pages/home.py"]
+run = ["uv run python -m here.build pages/*.py", "uv run pages/home.py"]
 
 [tasks.serve]
 dir = "web"
