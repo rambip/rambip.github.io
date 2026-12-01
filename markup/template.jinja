@@ -4,76 +4,36 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{{ title }}</title>
+        {{ bundle }}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+        />
         <link rel="stylesheet" href="/assets/style.css" />
         <link rel="stylesheet" href="/assets/language.css" />
         <link rel="stylesheet" href="/assets/code_highlighting.css" />
-        {{ bundle }}
-        <style>
-            .download-button {
-                background-color: #35765e;
-                border: none;
-                color: white;
-                padding: 10px 20px;
-                text-align: center;
-                text-decoration: none;
-                display: inline-block;
-                font-size: 16px;
-                margin: 10px 0;
-                cursor: pointer;
-                border-radius: 4px;
-            }
-            nav {
-                display: flex;
-                gap: 1rem;
-                align-items: center;
-                justify-content: space-between;
-            }
-            .github-link {
-                display: inline-flex;
-                align-items: center;
-                gap: 0.5rem;
-            }
-            .github-logo {
-                width: 24px;
-                height: 24px;
-            }
-        </style>
     </head>
-    <body id="root">
-        <nav>
-            {% if is_home %}
-            <span class="nav-title">rambip</span>
-            {% else %}
-            <a href="{{ home_page_url }}" class="nav-title">home</a>
-            {% endif %}
-            <a
-                href="https://github.com/rambip"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="github-link"
-            >
-                <img
-                    src="/assets/github-logo.svg"
-                    alt="GitHub"
-                    class="github-logo"
-                />
-            </a>
+    <body>
+        <nav class="nav">
+            <a href="{{ home_page_url }}"{% if is_home %} aria-current="page"{% endif %}>rambip</a>
+            {% for label, href in nav %}
+            <a href="{{ href }}"{% if href == current %} aria-current="page"{% endif %}>{{ label }}</a>
+            {% endfor %}
+            <a class="github" href="https://github.com/rambip" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
-        <div class="content">
-            <script id="file-content" type="text/plain">
-                {{ python_content_encoded }}
-            </script>
-            <button class="download-button" onclick="downloadFile()">
-                Download {{ python_filename }} locally
-            </button>
-            <a
-                class="download-button"
-                href="https://marimo.app?embed=true&code={{python_content_for_marimo}}"
-                target="_blank"
-            >
-                Open interactive version of the notebook
-            </a>
-
+        <main class="content">
+            {% if not is_home %}
+            <div class="notebook-links">
+                <button onclick="downloadFile()">Download {{ python_filename }}</button>
+                <a
+                    href="https://marimo.app?embed=true&code={{python_content_for_marimo}}"
+                    target="_blank"
+                    >Open in marimo</a
+                >
+            </div>
+            <script id="file-content" type="text/plain">{{ python_content_encoded }}</script>
             <script>
                 function downloadFile() {
                     const base64Content = document
@@ -95,15 +55,13 @@
                     URL.revokeObjectURL(url);
                 }
             </script>
-            {% for code_block, output, std_output in content %} {%if
-            code_block%} {{ code_block }} {%if output %}
-            <div class="cell-output">{{ output }}</div>
-            {%endif %} {%if std_output%}
-            <pre class="stdout">{{ std_output }}</pre>
-            {% endif %} {%else %} {%if output %}
-            <div>{{ output }}</div>
-            {%endif %} {%endif %} {% endfor %}
-        </div>
+            {% endif %}
+            {% for code_block, output, std_output in content %}
+            {% if code_block %}{{ code_block }}{% endif %}
+            {% if output %}<div class="cell-output">{{ output }}</div>{% endif %}
+            {% if std_output %}<pre class="stdout">{{ std_output }}</pre>{% endif %}
+            {% endfor %}
+        </main>
         {{ models }}
     </body>
 </html>

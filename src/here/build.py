@@ -112,14 +112,17 @@ def _render(
     bundle: str,
     *,
     is_home: bool,
+    nav: Sequence[tuple[str, str]],
     attributes: Mapping[str, Mapping[str, str]],
 ) -> str:
     snapshot = mw.load(page.path)
     assert not snapshot.stale, (
         f"{page.path} changed since its last run: run `python -m here.build {page.path}`"
     )
+    # Setup cells show nothing in marimo; molab adds its own widget there.
+    cells = [c for c in snapshot.cells if c.id != "setup"]
     content: list[tuple[str | None, str | None, str]] = []
-    for cell in snapshot.cells:
+    for cell in cells:
         code = None
         if not cell.config.get("hide_code") and not cell.config.get("disabled"):
             code = highlight(cell.code, _LEXER, _FORMATTER)
@@ -139,7 +142,7 @@ def _render(
             for text in o.formats.values()
         )
         content.append((code, output, stdout))
-    outputs = [o for cell in snapshot.cells for o in cell.outputs]
+    outputs = [o for cell in cells for o in cell.outputs]
     models = mw.widget_models_html(mw.widget_models_used_by(snapshot, outputs), store)
 
     source = page.python_content
@@ -151,6 +154,8 @@ def _render(
         models=models,
         home_page_url="/index.html",
         is_home=is_home,
+        nav=nav,
+        current=f"/{page.url}",
         python_content_encoded=base64.b64encode(source.encode()).decode(),
         python_filename=page.path.name,
         python_content_for_marimo=lzstring.LZString.compressToEncodedURIComponent(
@@ -164,9 +169,13 @@ def build_site(
     template: Template,
     dest: Path,
     *,
+    nav: Sequence[tuple[str, str]] = (),
     attributes: Mapping[str, Mapping[str, str]] = {},
 ) -> list[Path]:
-    """Write every page under `dest`, with assets and the elements bundle."""
+    """Write every page under `dest`, with assets and the elements bundle.
+
+    `nav` is the `(label, url)` links shown on top of every page.
+    """
     store = mw.FolderStore(dest / "assets" / "marimo", "/assets/marimo")
     bundle = mw.elements_bundle_html(store, ELEMENTS_BUNDLE)
     written = []
@@ -179,6 +188,7 @@ def build_site(
                 store,
                 bundle,
                 is_home=page is root,
+                nav=nav,
                 attributes=attributes,
             )
         )

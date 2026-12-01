@@ -67,8 +67,28 @@ with app.setup(hide_code=True):
             f"data-{name}": "false"
             for name in ("show-search", "show-download", "show-column-explorer")
         }
+        root = page_()
+        labels = {
+            "ascii.py": "ascii",
+            "rubiks.py": "rubiks",
+            "love_typst.py": "typst",
+            "journals.py": "blog",
+            "minimal_design.py": "minimalism",
+            "academic.py": "work",
+            "lambda_calc.py": "lambda",
+            "digestion.py": "digestion",
+            "distil.py": "distil",
+            "sketchy.py": "sketchy",
+            "media_test.py": "media",
+            "notebook.py": "jack",
+        }
+        nav = [(labels[page.path.name], f"/{page.url}") for page in root.children]
         written = build_site(
-            page_(), template, dest, attributes={"marimo-table": no_table_tools}
+            root,
+            template,
+            dest,
+            nav=nav,
+            attributes={"marimo-table": no_table_tools},
         )
         print(f"wrote {len(written)} pages")
 
