@@ -57,43 +57,62 @@ def _pages(root: Page) -> list[Page]:
     return ordered
 
 
-class _Table:
+def _table(element: mw.Element) -> str:
     """A `marimo-table` as a plain `<table>`.
 
     Searching, sorting and paging call Python, so on a static page marimo's
     table only shows the rows it was sent, behind controls that do nothing.
     """
+    data = json.loads(element.attributes["data-data"])
+    # Inline rows are a JSON string inside the JSON attribute.
+    assert isinstance(data, str), f"table data is not inline: {data!r}"
+    rows = json.loads(data)
+    types = json.loads(element.attributes["data-field-types"])
+    columns = [name for name, _ in types] if types else list(rows[0] if rows else [])
 
-    def fallback_html(self, element, output, store) -> str:
-        data = json.loads(element.attributes["data-data"])
-        # Inline rows are a JSON string inside the JSON attribute.
-        assert isinstance(data, str), f"table data is not inline: {data!r}"
-        rows = json.loads(data)
-        types = json.loads(element.attributes["data-field-types"])
-        columns = [name for name, _ in types] if types else list(rows[0] if rows else [])
+    def cell(tag: str, value) -> str:
+        return f"<{tag}>{html.escape('' if value is None else str(value))}</{tag}>"
 
-        def cell(tag: str, value) -> str:
-            return f"<{tag}>{html.escape('' if value is None else str(value))}</{tag}>"
-
-        head = "".join(cell("th", c) for c in columns)
-        body = "".join(
-            "<tr>" + "".join(cell("td", row.get(c)) for c in columns) + "</tr>"
-            for row in rows
-        )
-        # A count, or "too_many" when marimo did not count.
-        total = element.attributes.get("data-total-rows", str(len(rows)))
-        caption = (
-            f"<caption>{len(rows)} of {total} rows</caption>"
-            if total != str(len(rows))
-            else ""
-        )
-        return (
-            f'<table class="marimo-table">{caption}'
-            f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
-        )
+    head = "".join(cell("th", c) for c in columns)
+    body = "".join(
+        "<tr>" + "".join(cell("td", row.get(c)) for c in columns) + "</tr>"
+        for row in rows
+    )
+    # A count, or "too_many" when marimo did not count.
+    total = element.attributes.get("data-total-rows", str(len(rows)))
+    caption = (
+        f"<caption>{len(rows)} of {total} rows</caption>"
+        if total != str(len(rows))
+        else ""
+    )
+    return (
+        f'<table class="marimo-table">{caption}'
+        f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
+    )
 
 
-_REPLACEMENTS = {"marimo-table": _Table()}
+def _html(node: mw.Node, snapshot: mw.Snapshot, warned: bool = False) -> str:
+    """`node` as HTML; `warned` when an enclosing element already has a warning."""
+    if isinstance(node, str):
+        return node
+    if node.tag == "marimo-table":
+        return _table(node)
+    # Without a kernel, changing an element re-runs nothing: say so next to
+    # it, and link to the first cell that may be out of date. Elements of a
+    # form or batch share the warning of the whole.
+    affected = [] if warned else snapshot.cells_affected_by(node)
+    start = "".join(f' {k}="{html.escape(v)}"' for k, v in node.attributes.items())
+    children = "".join(
+        _html(child, snapshot, warned or bool(affected)) for child in node.children
+    )
+    element = f"<{node.tag}{start}>{children}</{node.tag}>"
+    if not affected:
+        return element
+    count = f"{len(affected)} cell{'s' if len(affected) > 1 else ''}"
+    return (
+        f'<div class="may-not-run">{element}<p>Static page: changing this may not'
+        f' update <a href="#cell-{affected[0].id}">{count} below</a>.</p></div>'
+    )
 
 
 def _render(
@@ -111,16 +130,17 @@ def _render(
     )
     # Setup cells show nothing in marimo; molab adds its own widget there.
     cells = [c for c in snapshot.cells if c.id != "setup"]
-    content: list[tuple[str | None, str | None, str]] = []
+    content: list[tuple[str, str | None, str | None, str]] = []
     for cell in cells:
         code = None
         if not cell.config.get("hide_code") and not cell.config.get("disabled"):
             code = highlight(cell.code, _LEXER, _FORMATTER)
         # Errors (mostly `mo.stop`) are left out, as marimo's app view does.
         output = "".join(
-            mw.output_html(o, store, replacements=_REPLACEMENTS)
+            _html(node, snapshot)
             for o in cell.outputs
             if "application/vnd.marimo+error" not in o.formats
+            for node in mw.output_nodes(o, store)
         )
         output = output or None
         stdout = "".join(
@@ -129,7 +149,7 @@ def _render(
             if o.stream == "stdout"
             for text in o.formats.values()
         )
-        content.append((code, output, stdout))
+        content.append((cell.id, code, output, stdout))
     outputs = [o for cell in cells for o in cell.outputs]
     models = mw.widget_models_html(mw.widget_models_used_by(snapshot, outputs), store)
 

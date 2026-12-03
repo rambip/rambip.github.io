@@ -233,6 +233,15 @@ pre:not(.stdout) {
     /* Charts and widgets with a fixed width wider than the column. */
     overflow-x: auto;
 }
+.may-not-run {
+    border-left: 2px solid #c0392b;
+    padding-left: 0.75em;
+}
+.may-not-run > p {
+    margin: 0.25em 0 0;
+    color: #c0392b;
+    font-size: 0.7em;
+}
 .stdout {
     margin: 0 0 1.5em;
     padding: 0 0 0 1em;
