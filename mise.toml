@@ -16,7 +16,10 @@ run = ".venv/bin/marimo edit . --no-token"
 [tasks.build]
 depends = ["sync", "copy-assets"]
 # Snapshots that are still up to date are skipped.
-run = ["uv run python -m here.build pages/*.py", "uv run pages/home.py"]
+run = [
+    "uv run python -m here.build pages/*.py vendor/sketchy-svg/notebooks/walkthrough.py",
+    "uv run pages/home.py",
+]
 
 [tasks.serve]
 dir = "web"

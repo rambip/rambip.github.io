@@ -8,3 +8,6 @@
 [submodule "vendor/jack-sparse-row"]
 	path = vendor/jack-sparse-row
 	url = https://github.com/rambip/jack-sparse-row.git
+[submodule "vendor/sketchy-svg"]
+	path = vendor/sketchy-svg
+	url = https://github.com/rambip/sketch-vectorization.git

@@ -16,7 +16,6 @@ with app.setup(hide_code=True):
     import marimo as mo
     import minimal_design
     import rubiks
-    import sketchy
     from jinja2 import Environment, FileSystemLoader
 
     from here import PATH_MARKUP, Embed
@@ -30,6 +29,12 @@ with app.setup(hide_code=True):
         "Jack Sparse-Row",
         url="jack_sparse_row.html",
     )
+    SKETCHY = Embed(
+        Path(__file__).parent.parent / "vendor/sketchy-svg/notebooks/walkthrough.py",
+        None,
+        "Paper implementation: sketch to SVG",
+        url="sketchy.html",
+    )
 
     def page_():
         return Embed(
@@ -41,6 +46,7 @@ with app.setup(hide_code=True):
                 JACK,
                 lambda_calc.page_(),
                 distil.page_(),
+                SKETCHY,
                 rubiks.page_(),
                 minimal_design.page_(),
                 journals.page_(),
@@ -48,7 +54,6 @@ with app.setup(hide_code=True):
                 love_typst.page_(),
                 academic.page_(),
                 digestion.page_(),
-                sketchy.page_(),
             ],
             url="index.html",
         )
@@ -70,6 +75,7 @@ with app.setup(hide_code=True):
             "lambda_calc.py": "lambda",
             "distil.py": "distil",
             "notebook.py": "jack",
+            "walkthrough.py": "sketchy",
         }
         # Pages without a label are built but not linked, such as digestion.
         nav = [
@@ -129,6 +135,12 @@ def _():
 @app.cell
 def _():
     distil.page_()
+    return
+
+
+@app.cell
+def _():
+    SKETCHY
     return
 
 
