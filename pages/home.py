@@ -14,7 +14,6 @@ with app.setup(hide_code=True):
     import lambda_calc
     import love_typst
     import marimo as mo
-    import media_test
     import minimal_design
     import rubiks
     import sketchy
@@ -38,18 +37,18 @@ with app.setup(hide_code=True):
             globals()["app"],
             "Rambip's website",
             [
-                ascii.page_(),
-                rubiks.page_(),
-                love_typst.page_(),
-                journals.page_(),
-                minimal_design.page_(),
-                academic.page_(),
-                lambda_calc.page_(),
-                digestion.page_(),
-                distil.page_(),
-                sketchy.page_(),
-                media_test.page_(),
+                # In nav and home order; unlabeled pages after them.
                 JACK,
+                lambda_calc.page_(),
+                distil.page_(),
+                rubiks.page_(),
+                minimal_design.page_(),
+                journals.page_(),
+                ascii.page_(),
+                love_typst.page_(),
+                academic.page_(),
+                digestion.page_(),
+                sketchy.page_(),
             ],
             url="index.html",
         )
@@ -63,33 +62,22 @@ with app.setup(hide_code=True):
         template = Environment(loader=FileSystemLoader(PATH_MARKUP)).get_template(
             "template.jinja"
         )
-        no_table_tools = {
-            f"data-{name}": "false"
-            for name in ("show-search", "show-download", "show-column-explorer")
-        }
         root = page_()
         labels = {
-            "ascii.py": "ascii",
             "rubiks.py": "rubiks",
-            "love_typst.py": "typst",
             "journals.py": "blog",
             "minimal_design.py": "minimalism",
-            "academic.py": "work",
             "lambda_calc.py": "lambda",
-            "digestion.py": "digestion",
             "distil.py": "distil",
-            "sketchy.py": "sketchy",
-            "media_test.py": "media",
             "notebook.py": "jack",
         }
-        nav = [(labels[page.path.name], f"/{page.url}") for page in root.children]
-        written = build_site(
-            root,
-            template,
-            dest,
-            nav=nav,
-            attributes={"marimo-table": no_table_tools},
-        )
+        # Pages without a label are built but not linked, such as digestion.
+        nav = [
+            (labels[page.path.name], f"/{page.url}")
+            for page in root.children
+            if page.path.name in labels
+        ]
+        written = build_site(root, template, dest, nav=nav)
         print(f"wrote {len(written)} pages")
 
 @app.cell
@@ -128,19 +116,7 @@ def _():
 
 @app.cell
 def _():
-    journals.page_()
-    return
-
-
-@app.cell
-def _():
-    rubiks.page_()
-    return
-
-
-@app.cell
-def _():
-    ascii.page_()
+    JACK
     return
 
 
@@ -152,13 +128,13 @@ def _():
 
 @app.cell
 def _():
-    love_typst.page_()
+    distil.page_()
     return
 
 
 @app.cell
 def _():
-    academic.page_()
+    rubiks.page_()
     return
 
 
@@ -170,13 +146,7 @@ def _():
 
 @app.cell
 def _():
-    media_test.page_()
-    return
-
-
-@app.cell
-def _():
-    distil.page_()
+    journals.page_()
     return
 
 

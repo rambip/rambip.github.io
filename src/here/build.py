@@ -10,9 +10,9 @@ from __future__ import annotations
 
 import base64
 import html
+import json
 import sys
-from collections.abc import Mapping, Sequence
-from html.parser import HTMLParser
+from collections.abc import Sequence
 from pathlib import Path
 from typing import Protocol
 
@@ -57,52 +57,43 @@ def _pages(root: Page) -> list[Page]:
     return ordered
 
 
-class _SetAttributes(HTMLParser):
-    """Copy HTML through, overriding attributes of the given tags."""
+class _Table:
+    """A `marimo-table` as a plain `<table>`.
 
-    def __init__(self, attributes: Mapping[str, Mapping[str, str]]) -> None:
-        super().__init__(convert_charrefs=False)
-        self.attributes = attributes
-        self.parts: list[str] = []
+    Searching, sorting and paging call Python, so on a static page marimo's
+    table only shows the rows it was sent, behind controls that do nothing.
+    """
 
-    def _tag(self, tag: str, attrs: list[tuple[str, str | None]], end: str) -> None:
-        merged = dict(attrs) | dict(self.attributes.get(tag, {}))
-        rendered = "".join(
-            f" {k}" if v is None else f' {k}="{html.escape(v)}"'
-            for k, v in merged.items()
+    def fallback_html(self, element, output, store) -> str:
+        data = json.loads(element.attributes["data-data"])
+        # Inline rows are a JSON string inside the JSON attribute.
+        assert isinstance(data, str), f"table data is not inline: {data!r}"
+        rows = json.loads(data)
+        types = json.loads(element.attributes["data-field-types"])
+        columns = [name for name, _ in types] if types else list(rows[0] if rows else [])
+
+        def cell(tag: str, value) -> str:
+            return f"<{tag}>{html.escape('' if value is None else str(value))}</{tag}>"
+
+        head = "".join(cell("th", c) for c in columns)
+        body = "".join(
+            "<tr>" + "".join(cell("td", row.get(c)) for c in columns) + "</tr>"
+            for row in rows
         )
-        self.parts.append(f"<{tag}{rendered}{end}>")
-
-    def handle_starttag(self, tag, attrs):
-        self._tag(tag, attrs, "")
-
-    def handle_startendtag(self, tag, attrs):
-        self._tag(tag, attrs, " /")
-
-    def handle_endtag(self, tag):
-        self.parts.append(f"</{tag}>")
-
-    def handle_data(self, data):
-        self.parts.append(data)
-
-    def handle_entityref(self, name):
-        self.parts.append(f"&{name};")
-
-    def handle_charref(self, name):
-        self.parts.append(f"&#{name};")
-
-    def handle_comment(self, data):
-        self.parts.append(f"<!--{data}-->")
-
-    def handle_decl(self, decl):
-        self.parts.append(f"<!{decl}>")
+        # A count, or "too_many" when marimo did not count.
+        total = element.attributes.get("data-total-rows", str(len(rows)))
+        caption = (
+            f"<caption>{len(rows)} of {total} rows</caption>"
+            if total != str(len(rows))
+            else ""
+        )
+        return (
+            f'<table class="marimo-table">{caption}'
+            f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
+        )
 
 
-def set_attributes(source: str, attributes: Mapping[str, Mapping[str, str]]) -> str:
-    parser = _SetAttributes(attributes)
-    parser.feed(source)
-    parser.close()
-    return "".join(parser.parts)
+_REPLACEMENTS = {"marimo-table": _Table()}
 
 
 def _render(
@@ -113,7 +104,6 @@ def _render(
     *,
     is_home: bool,
     nav: Sequence[tuple[str, str]],
-    attributes: Mapping[str, Mapping[str, str]],
 ) -> str:
     snapshot = mw.load(page.path)
     assert not snapshot.stale, (
@@ -128,13 +118,11 @@ def _render(
             code = highlight(cell.code, _LEXER, _FORMATTER)
         # Errors (mostly `mo.stop`) are left out, as marimo's app view does.
         output = "".join(
-            mw.output_html(o, store)
+            mw.output_html(o, store, replacements=_REPLACEMENTS)
             for o in cell.outputs
             if "application/vnd.marimo+error" not in o.formats
         )
         output = output or None
-        if output is not None:
-            output = set_attributes(output, attributes)
         stdout = "".join(
             str(text)
             for o in cell.console
@@ -170,7 +158,6 @@ def build_site(
     dest: Path,
     *,
     nav: Sequence[tuple[str, str]] = (),
-    attributes: Mapping[str, Mapping[str, str]] = {},
 ) -> list[Path]:
     """Write every page under `dest`, with assets and the elements bundle.
 
@@ -189,7 +176,6 @@ def build_site(
                 bundle,
                 is_home=page is root,
                 nav=nav,
-                attributes=attributes,
             )
         )
         written.append(output)

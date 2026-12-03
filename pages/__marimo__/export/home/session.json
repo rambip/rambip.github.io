@@ -6,7 +6,7 @@
  "cells": [
   {
    "id": "setup",
-   "code_hash": "0be4560b1d36f4b24018954415259786",
+   "code_hash": "81b0d185b01b2190213f64011b7489ba",
    "outputs": [
     {
      "type": "data",
@@ -50,7 +50,7 @@
     {
      "type": "data",
      "data": {
-      "text/html": "<marimo-ui-element object-id='vblA-0' random-id='05a49c9a-f901-3b41-2b39-d529f9fdd665'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;age&#92;&quot;:23,&#92;&quot;name&#92;&quot;:&#92;&quot;Antonin&#92;&quot;,&#92;&quot;alias&#92;&quot;:&#92;&quot;rambip&#92;&quot;,&#92;&quot;mail&#92;&quot;:&#92;&quot;antonin.peronnet@telecom-paris.fr&#92;&quot;}&#93;&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;age&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;name&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;alias&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;mail&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+      "text/html": "<marimo-ui-element object-id='vblA-0' random-id='014758d7-6203-6a16-57d0-d804f88a73e7'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;age&#92;&quot;:23,&#92;&quot;name&#92;&quot;:&#92;&quot;Antonin&#92;&quot;,&#92;&quot;alias&#92;&quot;:&#92;&quot;rambip&#92;&quot;,&#92;&quot;mail&#92;&quot;:&#92;&quot;antonin.peronnet@telecom-paris.fr&#92;&quot;}&#93;&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;age&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;name&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;alias&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;mail&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
      }
     }
    ],
@@ -71,12 +71,12 @@
   },
   {
    "id": "lEQa",
-   "code_hash": "92b679596b5e5afe769062e95413659b",
+   "code_hash": "b9b507acdaa100f6590fda3779d15e99",
    "outputs": [
     {
      "type": "data",
      "data": {
-      "text/html": "<a href=\"/journals.py.html\">My blogposts</a>"
+      "text/html": "<a href=\"/jack_sparse_row.html\">Jack Sparse-Row</a>"
      }
     }
    ],
@@ -84,32 +84,6 @@
   },
   {
    "id": "PKri",
-   "code_hash": "ee0c7a61beb622c16aa4c8587a308432",
-   "outputs": [
-    {
-     "type": "data",
-     "data": {
-      "text/html": "<a href=\"/rubiks.py.html\">Rubik's cube emulation in 10 lines of numpy</a>"
-     }
-    }
-   ],
-   "console": []
-  },
-  {
-   "id": "Xref",
-   "code_hash": "c05ab20ee4f38afe7f17443ce7f16bef",
-   "outputs": [
-    {
-     "type": "data",
-     "data": {
-      "text/html": "<a href=\"/ascii.py.html\">Ascii art !</a>"
-     }
-    }
-   ],
-   "console": []
-  },
-  {
-   "id": "SFPL",
    "code_hash": "fba167dbfb5d11ce54d2f5721283ff4a",
    "outputs": [
     {
@@ -122,33 +96,33 @@
    "console": []
   },
   {
+   "id": "Xref",
+   "code_hash": "f41bdd9b82a26721ca32310cf6f811e2",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/distil.py.html\">Mapping public opinion with embeddings</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "SFPL",
+   "code_hash": "ee0c7a61beb622c16aa4c8587a308432",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/rubiks.py.html\">Rubik's cube emulation in 10 lines of numpy</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
    "id": "BYtC",
-   "code_hash": "55f67df5b8ed2fc1af646056c00ce832",
-   "outputs": [
-    {
-     "type": "data",
-     "data": {
-      "text/html": "<a href=\"/love_typst.py.html\">The greatest markup language</a>"
-     }
-    }
-   ],
-   "console": []
-  },
-  {
-   "id": "RGSE",
-   "code_hash": "5f83129ace27089c463585b8f5db7b5a",
-   "outputs": [
-    {
-     "type": "data",
-     "data": {
-      "text/html": "<a href=\"/academic.py.html\">Me in the working world</a>"
-     }
-    }
-   ],
-   "console": []
-  },
-  {
-   "id": "Kclp",
    "code_hash": "21de43c177e278b4835d11a5e592c77b",
    "outputs": [
     {
@@ -161,26 +135,13 @@
    "console": []
   },
   {
-   "id": "emfo",
-   "code_hash": "129e6b8b1c977b5475dae3ccecb8ff60",
+   "id": "RGSE",
+   "code_hash": "92b679596b5e5afe769062e95413659b",
    "outputs": [
     {
      "type": "data",
      "data": {
-      "text/html": "<a href=\"/media_test.py.html\">Static media test</a>"
-     }
-    }
-   ],
-   "console": []
-  },
-  {
-   "id": "Hstk",
-   "code_hash": "f41bdd9b82a26721ca32310cf6f811e2",
-   "outputs": [
-    {
-     "type": "data",
-     "data": {
-      "text/html": "<a href=\"/distil.py.html\">Mapping public opinion with embeddings</a>"
+      "text/html": "<a href=\"/journals.py.html\">My blogposts</a>"
      }
     }
    ],
