@@ -1,0 +1,21 @@
+{# The card, drawn by tippy.js over a link that carries a preview (here/previews.py); not on touch
+   screens, where a tap follows the link. #}
+<script src="https://unpkg.com/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js"></script>
+<script>
+  tippy("a[data-preview-title]", {
+    theme: "preview", placement: "top", arrow: false, maxWidth: 360, delay: [250, 0], touch: false,
+    interactive: true, appendTo: () => document.body,
+    content(a) {
+      const card = document.createElement("a");
+      card.className = "preview"; card.href = a.href;
+      const { previewImage: image, previewSite: site, previewTitle: title, previewDescription: description } = a.dataset;
+      if (image) { const img = new Image(); img.src = image; img.alt = ""; card.append(img); }
+      for (const [cls, text] of [["site", site], ["title", title], ["description", description]]) {
+        if (!text) continue;
+        const el = document.createElement("span"); el.className = cls; el.textContent = text; card.append(el);
+      }
+      return card;
+    },
+  });
+</script>

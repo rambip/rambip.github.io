@@ -4,6 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{{ title }}</title>
+        <link rel="icon" type="image/png" href="/assets/favicon.png" />
         {{ bundle }}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,21 +17,25 @@
         <link rel="stylesheet" href="/assets/code_highlighting.css" />
     </head>
     <body>
-        <nav class="nav">
-            <a href="{{ home_page_url }}"{% if is_home %} aria-current="page"{% endif %}>rambip</a>
-            {% for label, href in nav %}
-            <a href="{{ href }}"{% if href == current %} aria-current="page"{% endif %}>{{ label }}</a>
+        {% macro tree(nodes) %}
+        <ul>
+            {% for label, href, state, under in nodes %}
+            <li>
+                <a href="{{ href }}"{% if state == "page" %} aria-current="page"{% elif state == "open" %} class="open"{% endif %}>{{ label }}</a>
+                {% if under %}{{ tree(under) }}{% endif %}
+            </li>
             {% endfor %}
-            <a class="github" href="https://github.com/rambip" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </nav>
+        </ul>
+        {% endmacro %}
+        <nav class="nav">{{ tree(nav) }}</nav>
         <main class="content">
-            {% if not is_home %}
+            {% if source %}
             <div class="notebook-links">
-                <button onclick="downloadFile()">Download {{ python_filename }}</button>
+                <button onclick="downloadFile()"><span aria-hidden="true">⬇</span> {{ python_filename }}</button>
                 <a
                     href="https://marimo.app?embed=true&code={{python_content_for_marimo}}"
                     target="_blank"
-                    >Open in marimo</a
+                    ><span aria-hidden="true">▶</span> Open in marimo</a
                 >
             </div>
             <script id="file-content" type="text/plain">{{ python_content_encoded }}</script>
@@ -65,5 +70,6 @@
             {% endfor %}
         </main>
         {{ models }}
+        {% include "previews.html" %}
     </body>
 </html>

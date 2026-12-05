@@ -1,164 +1,75 @@
 import marimo
 
-__generated_with = "0.19.9"
+__generated_with = "0.23.14"
 app = marimo.App(width="medium")
 
 with app.setup(hide_code=True):
+    import os
     from pathlib import Path
 
     import academic
-    import ascii
+    import ai_about
+    import blog
     import digestion
-    import distil
-    import journals
-    import lambda_calc
-    import love_typst
     import marimo as mo
-    import minimal_design
-    import rubiks
+    import notebooks
     from jinja2 import Environment, FileSystemLoader
 
     from here import PATH_MARKUP, Embed
     from here.build import build_site
+    from here.previews import Previews
 
-    # Runs on molab (GPU): its committed export is rendered, never re-run here,
-    # and a stale export fails the build.
-    JACK = Embed(
-        Path(__file__).parent.parent / "vendor/jack-sparse-row/notebook.py",
-        None,
-        "Jack Sparse-Row",
-        url="jack_sparse_row.html",
-    )
-    SKETCHY = Embed(
-        Path(__file__).parent.parent / "vendor/sketchy-svg/notebooks/walkthrough.py",
-        None,
-        "Paper implementation: sketch to SVG",
-        url="sketchy.html",
-    )
+    ROOT = Path(__file__).parent.parent
 
     def page_():
         return Embed(
             __file__,
             globals()["app"],
-            "Rambip's website",
+            "Antonin Peronnet (rambip)",
             [
-                # In nav and home order; unlabeled pages after them.
-                JACK,
-                lambda_calc.page_(),
-                distil.page_(),
-                SKETCHY,
-                rubiks.page_(),
-                minimal_design.page_(),
-                journals.page_(),
-                ascii.page_(),
-                love_typst.page_(),
-                academic.page_(),
-                digestion.page_(),
+                notebooks.page_(),
+                ai_about.page_(),
+                blog.page_(),
+                academic.page_().hidden(),
+                digestion.page_().hidden(),
             ],
             url="index.html",
+            label="rambip",
+            links=[
+                ("github", "https://github.com/rambip"),
+                ("linkedin", "https://www.linkedin.com/in/antonin-peronnet/"),
+            ],
         )
 
     def generate_website():
         """Build the static site from `marimo export session` snapshots. Only
         reachable via `uv run pages/home.py`: marimo never runs the
         `__main__` guard, so this can't recurse into itself."""
-        dest = Path(__file__).parent.parent / "web"
+        dest = ROOT / "web"
         dest.mkdir(exist_ok=True)
         template = Environment(loader=FileSystemLoader(PATH_MARKUP)).get_template(
             "template.jinja"
         )
-        root = page_()
-        labels = {
-            "rubiks.py": "rubiks",
-            "journals.py": "blog",
-            "minimal_design.py": "minimalism",
-            "lambda_calc.py": "lambda",
-            "distil.py": "distil",
-            "notebook.py": "jack",
-            "walkthrough.py": "sketchy",
-        }
-        # Pages without a label are built but not linked, such as digestion.
-        nav = [
-            (labels[page.path.name], f"/{page.url}")
-            for page in root.children
-            if page.path.name in labels
-        ]
-        written = build_site(root, template, dest, nav=nav)
+        # CI uses the committed previews: a new link's preview is fetched by
+        # a local build, which then commits `link-previews.json`.
+        previews = Previews(ROOT / "link-previews.json", offline="CI" in os.environ)
+        written = build_site(page_(), template, dest, previews=previews)
         print(f"wrote {len(written)} pages")
 
-@app.cell
-def _():
-    from here import me
-
-    return (me,)
-
 
 @app.cell(hide_code=True)
 def _():
     mo.md(r"""
-    # Antonin's Website
+    # Antonin Peronnet
 
-    Hey ! It's me, Antonin @rambip
+    Hi, I'm Antonin, aka @rambip.
 
-    As you probably notice, this is not a very usual website. But I bet you will love it !
+    - [Notebooks](/notebooks.py.html): interactive notebooks, two of them prize-winning
+    - [AI](/ai): my work on AI safety and outreach
+    - [Blog](/blog.py.html)
+
+    Elsewhere: [GitHub](https://github.com/rambip), [LinkedIn](https://www.linkedin.com/in/antonin-peronnet/).
     """)
-    return
-
-
-@app.cell
-def _(me):
-    rambip = me()
-    rambip
-    return
-
-
-@app.cell(hide_code=True)
-def _():
-    mo.md(r"""
-    ## The stuff
-    """)
-    return
-
-
-@app.cell
-def _():
-    JACK
-    return
-
-
-@app.cell
-def _():
-    lambda_calc.page_()
-    return
-
-
-@app.cell
-def _():
-    distil.page_()
-    return
-
-
-@app.cell
-def _():
-    SKETCHY
-    return
-
-
-@app.cell
-def _():
-    rubiks.page_()
-    return
-
-
-@app.cell
-def _():
-    minimal_design.page_()
-    return
-
-
-@app.cell
-def _():
-    journals.page_()
     return
 
 

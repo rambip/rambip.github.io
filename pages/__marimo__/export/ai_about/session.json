@@ -1,0 +1,34 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "a9798ef15b924c869ff0d9fb9bbea84b",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "002707a148774a9c52a4a7727226a2f3",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"antonin-peronnet-rambip-linkedin-cv\">Antonin Peronnet @rambip (<a href=\"https://www.linkedin.com/in/antonin-peronnet/\" rel=\"noopener noreferrer\" target=\"_blank\">Linkedin</a>, <a href=\"/ai/cv-ai-safety.pdf\">CV</a> ).</h1>\n<span class=\"paragraph\"><strong>You should hire or fund me to work on AI safety and outreach.</strong> Here is why.</span>\n<h2 id=\"1-im-agi-pilled-and-motivated\">1. I'm AGI-pilled and motivated</h2>\n<span class=\"paragraph\">I started worrying about AI risks in 2020. For a long time I was frustrated not to be in the right environment to contribute, so I set out to change that.</span>\n<ul>\n<li>I co-founded <a href=\"https://piaf-saclay.org/\" rel=\"noopener noreferrer\" target=\"_blank\">PIAF</a>, a student association dedicated to outreach on AI risks. We organized <a href=\"https://piaf-saclay.org/evenements-passes.html\" rel=\"noopener noreferrer\" target=\"_blank\">4 conferences</a>.</li>\n<li>I volunteered 300 hours at PauseIA between August and November 2026: flyering, and managing local initiatives.</li>\n<li>I did the BlueDot Impact strategy course, and I read AI safety content about 10 hours a week.</li>\n<li>I initiated <a href=\"https://encadrer-ia-frontiere.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">the Paris-Saclay call to regulate frontier AI</a>. We got 200 signatures in 3 days, and we plan to get university directors to sign.</li>\n</ul>\n<h2 id=\"2-im-a-strong-community-builder\">2. I'm a strong community builder</h2>\n<ul>\n<li>I gave <a href=\"/ai/conference\">a talk in front of 40 people at my university</a>.</li>\n<li>I led PauseIA's <a href=\"/ai/local-groups\">local groups team</a> and presented our campaign to the groups.</li>\n<li>I was a member of <a href=\"https://forumaster.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Aster</a>, a career fair oriented towards beneficial impact. We reached out to thousands of companies.</li>\n<li>I know how to build clean websites: <a href=\"https://pauseia.rambip.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">my PauseIA page</a>, <a href=\"https://encadrer-ia-frontiere.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">the Paris-Saclay call website</a>.</li>\n<li>I led a reading group on AI safety, explaining one topic to the audience every month (watermarking, oversight, data poisoning, emergent misalignment, self-awareness).</li>\n</ul>\n<h2 id=\"3-i-know-the-research-and-software-development-ecosystems\">3. I know the research and software development ecosystems</h2>\n<ul>\n<li>A 6-month internship at CEA: explainable AI for audio models, in the AI robustness and safety team (SAEs, attribution methods).</li>\n<li>A 6-month internship at Open Source Politics: building software for participatory democracy.</li>\n<li>I took part in an <a href=\"https://github.com/rambip/rafty/blob/main/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">Apart Research hackathon on software verification</a>.</li>\n<li>I have written prize-winning ML notebooks: <a href=\"/jack_sparse_row.html\">one on interpretability</a> and <a href=\"/sketchy.html\">one on sketch vectorization</a>.</li>\n<li>I have opened <a href=\"https://github.com/search?q=is%3Aissue+author%3Arambip&amp;type=issues\" rel=\"noopener noreferrer\" target=\"_blank\">400 GitHub issues</a> over the years.</li>\n</ul>\n<h2 id=\"4-i-make-good-stuff\">4. I make good stuff</h2>\n<ul>\n<li><a href=\"https://nouvellemachine.com/song\" rel=\"noopener noreferrer\" target=\"_blank\">A clip for laypeople about AI incidents, in 8 languages</a>.</li>\n<li><a href=\"https://github.com/puushtab/radio-gaga\" rel=\"noopener noreferrer\" target=\"_blank\">A hackathon project on AI for radiology</a>: our team was in the top 10%.</li>\n<li>A tool to analyze answers to open questions in surveys.</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

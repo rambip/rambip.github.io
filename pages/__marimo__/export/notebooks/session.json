@@ -1,0 +1,99 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "e68e11492bb88c3006337a756b7c33d3",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "4e032983a303e542ddfb2affb3387ce5",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"notebooks\">Notebooks</h1>\n<span class=\"paragraph\">Interactive notebooks, written with <a href=\"https://marimo.io\" rel=\"noopener noreferrer\" target=\"_blank\">marimo</a>.\nTwo of them won prizes: on interpretability (Jack Sparse-Row) and on sketch\nvectorization.</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "MJUe",
+   "code_hash": "b9b507acdaa100f6590fda3779d15e99",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/jack_sparse_row.html\">Jack Sparse-Row</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "vblA",
+   "code_hash": "fba167dbfb5d11ce54d2f5721283ff4a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/lambda_calc.py.html\">Curryparty: a pinch of Lambda Calculus</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "bkHC",
+   "code_hash": "f41bdd9b82a26721ca32310cf6f811e2",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/distil.py.html\">Mapping public opinion with embeddings</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "lEQa",
+   "code_hash": "0ff31d31df3fc169d5665adc143766b8",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/sketchy.html\">Paper implementation: sketch to SVG</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "PKri",
+   "code_hash": "ee0c7a61beb622c16aa4c8587a308432",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/rubiks.py.html\">Rubik's cube emulation in 10 lines of numpy</a>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

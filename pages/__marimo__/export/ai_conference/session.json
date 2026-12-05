@@ -1,0 +1,34 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "2aafa1bd5f3f4ab5d9c82d18b0f07f76",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "25792b16504e40e5911db075bd21c948",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"ia-ou-en-sommes-nous\">IA : o\u00f9 en sommes-nous ?</h1>\n<div class=\"intro\">\n<figure>\n<img src=\"/ai/conf-telecom-crop.jpg\" alt=\"Antonin giving the talk in a lecture hall at T\u00e9l\u00e9com Paris\">\n<figcaption>Sorry for the image quality.</figcaption>\n</figure>\n<div>\n<span class=\"paragraph\">A talk I gave at T\u00e9l\u00e9com Paris on 23 September 2026\n(<a href=\"https://luma.com/2q0n7c9p\">event page</a>). About 40 people came.</span>\n<span class=\"paragraph\">The window to act on the trajectory of frontier AI is closing. The talk explains why: the human\nbrain is far from the limit of cognitive abilities, cognitive abilities give a lot of power,\nmisalignment emerges from optimization, and it is hard to detect.</span>\n</div>\n</div>\n\n<h2 id=\"slides\">Slides</h2>\n<div class=\"slides\">\n<a href=\"/slides/ia-ou-en-sommes-nous.pdf#page=1\"><img src=\"/ai/talk-slide-1.jpg\" alt=\"Slide 1: IA : o\u00f9 en sommes-nous ?\"></a>\n<a href=\"/slides/ia-ou-en-sommes-nous.pdf#page=32\"><img src=\"/ai/talk-slide-32.jpg\" alt=\"Slide 32: Le\u00e7on am\u00e8re (Bitter lesson)\"></a>\n<a href=\"/slides/ia-ou-en-sommes-nous.pdf#page=54\"><img src=\"/ai/talk-slide-54.jpg\" alt=\"Slide 54: D\u00e9salignement \u00e9mergent\"></a>\n</div>\n\n<span class=\"paragraph\"><a href=\"/slides/ia-ou-en-sommes-nous.pdf\">All 75 slides (PDF, in French)</a>.</span></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

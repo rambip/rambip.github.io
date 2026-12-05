@@ -44,7 +44,7 @@ jobs:
       - uses: astral-sh/setup-uv@v4
 
       - name: Copy assets
-        run: mkdir -p web && cp -r assets web/assets
+        run: mkdir -p web && cp -r assets web/assets && cp -r static/. web/
 
       # Renders the committed session snapshots; fails if one is stale.
       - name: Build site

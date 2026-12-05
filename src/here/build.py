@@ -11,6 +11,7 @@ from __future__ import annotations
 import base64
 import html
 import json
+import re
 import sys
 from collections.abc import Sequence
 from pathlib import Path
@@ -22,6 +23,8 @@ from jinja2 import Template
 from pygments import highlight
 from pygments.formatters.html import HtmlFormatter
 from pygments.lexers.python import PythonLexer
+
+from here.previews import Preview, Previews
 
 _LEXER = PythonLexer()
 _FORMATTER = HtmlFormatter()
@@ -35,8 +38,18 @@ class Page(Protocol):
     path: Path
     url: str
     title: str
+    href: str
+    label: str
+    listed: bool
+    links: Sequence[tuple[str, str]]
     python_content: str
     children: Sequence[Page]
+    source: bool
+
+
+# A link of the nav: (label, href, state, the links under it). The state is
+# "page" for the page shown, "open" for its ancestors, "" for the others.
+Node = tuple[str, str, str, list["Node"]]
 
 
 def _pages(root: Page) -> list[Page]:
@@ -115,15 +128,41 @@ def _html(node: mw.Node, snapshot: mw.Snapshot, warned: bool = False) -> str:
     )
 
 
-def _render(
-    page: Page,
-    template: Template,
-    store: mw.FolderStore,
-    bundle: str,
-    *,
-    is_home: bool,
-    nav: Sequence[tuple[str, str]],
-) -> str:
+def _parents(root: Page) -> dict[str, Page]:
+    """Each page's parent, by url: the first page that lists it."""
+    parents: dict[str, Page] = {}
+
+    def visit(page: Page) -> None:
+        for child in page.children:
+            if child.url not in parents and child.url != root.url:
+                parents[child.url] = page
+                visit(child)
+
+    visit(root)
+    return parents
+
+
+def _nav(page: Page, root: Page, parents: dict[str, Page]) -> list[Node]:
+    """The tree of pages, open down to `page`: each ancestor shows its
+    children, as does `page` itself."""
+    chain = [page]
+    while chain[-1].url in parents:
+        chain.append(parents[chain[-1].url])
+    on_path = {p.url for p in chain}
+
+    def node(p: Page) -> Node:
+        state = "page" if p.url == page.url else "open" if p.url in on_path else ""
+        under: list[Node] = []
+        if state:
+            under = [node(c) for c in p.children if c.listed]
+            under += [(label, href, "", []) for label, href in p.links]
+        return (p.label, p.href, state, under)
+
+    return [node(root)]
+
+
+def _content(page: Page, store: mw.FolderStore):
+    """The cells of `page` as (id, code, output, stdout), and its widget models."""
     snapshot = mw.load(page.path)
     assert not snapshot.stale, (
         f"{page.path} changed since its last run: run `python -m here.build {page.path}`"
@@ -152,18 +191,49 @@ def _render(
         content.append((cell.id, code, output, stdout))
     outputs = [o for cell in cells for o in cell.outputs]
     models = mw.widget_models_html(mw.widget_models_used_by(snapshot, outputs), store)
+    return content, models
 
+
+_PARAGRAPH = re.compile(r'<(?:p|span class="paragraph")>(.*?)</(?:p|span)>', re.S)
+_IMAGE = re.compile(r'<img src="((?:/|https?://)[^"]+)"')
+
+
+def _preview(page: Page, content) -> Preview:
+    """The card of a link to `page`: its title, first paragraph and picture."""
+    text = "".join(o for _, _, o, _ in content if o)
+    preview = Preview(site="rambip.fr", title=page.title.lstrip("# "))
+    for m in _PARAGRAPH.finditer(text):
+        words = html.unescape(re.sub(r"<[^>]+>", "", m[1])).split()
+        if words:
+            description = " ".join(words)
+            preview["description"] = description[:300]
+            break
+    if image := _IMAGE.search(text):
+        preview["image"] = image[1]
+    return preview
+
+
+def _render(
+    page: Page,
+    template: Template,
+    bundle: str,
+    content,
+    models: str,
+    *,
+    nav: list[Node],
+) -> str:
+    # The bundle is 3.5 MB: leave it out of pages that use no marimo element,
+    # such as pages of plain markdown.
+    uses_elements = models or any("<marimo-" in (o or "") for _, _, o, _ in content)
     source = page.python_content
     return template.render(
-        title=page.title,
+        title=page.title.lstrip("# "),
         name=page.path.name,
         content=content,
-        bundle=bundle,
+        bundle=bundle if uses_elements else "",
         models=models,
-        home_page_url="/index.html",
-        is_home=is_home,
         nav=nav,
-        current=f"/{page.url}",
+        source=page.source and page.children == (),
         python_content_encoded=base64.b64encode(source.encode()).decode(),
         python_filename=page.path.name,
         python_content_for_marimo=lzstring.LZString.compressToEncodedURIComponent(
@@ -177,27 +247,29 @@ def build_site(
     template: Template,
     dest: Path,
     *,
-    nav: Sequence[tuple[str, str]] = (),
+    previews: Previews | None = None,
 ) -> list[Path]:
     """Write every page under `dest`, with assets and the elements bundle.
 
-    `nav` is the `(label, url)` links shown on top of every page.
+    Each page shows the tree of pages down to it on top. `previews` adds a
+    card to the links of its cells, to this site's pages or to others.
     """
     store = mw.FolderStore(dest / "assets" / "marimo", "/assets/marimo")
     bundle = mw.elements_bundle_html(store, ELEMENTS_BUNDLE)
+    parents = _parents(root)
+    pages = [(page, *_content(page, store)) for page in _pages(root)]
+    internal = {page.href: _preview(page, content) for page, content, _ in pages}
     written = []
-    for page in _pages(root):
+    for page, content, models in pages:
+        if previews:
+            content = [
+                (id, code, output and previews.annotate(output, internal), stdout)
+                for id, code, output, stdout in content
+            ]
         output = dest / page.url
-        output.write_text(
-            _render(
-                page,
-                template,
-                store,
-                bundle,
-                is_home=page is root,
-                nav=nav,
-            )
-        )
+        output.parent.mkdir(parents=True, exist_ok=True)
+        nav = _nav(page, root, parents)
+        output.write_text(_render(page, template, bundle, content, models, nav=nav))
         written.append(output)
     return written
 

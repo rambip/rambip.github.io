@@ -1,0 +1,617 @@
+{
+  "http://www.madore.org/~david/weblog/": {
+    "description": "David Alexander Madore's WebLog / Diary",
+    "site": "madore.org",
+    "title": "David Madore's WebLog"
+  },
+  "https://aboutibs.org/what-is-ibs/post-infectious-ibs/": {
+    "description": "IBS can be caused by a variety of factors. One common cause of IBS is infectious gastroenteritis, also known as food poisoning. This subtype of IBS is called",
+    "image": "https://aboutibs.org/wp-content/uploads/sites/13/Post-Infectious-IBS-PI-IBS.png",
+    "site": "About IBS",
+    "title": "Post Infectious IBS - About IBS"
+  },
+  "https://altair-viz.github.io/": {
+    "site": "altair-viz.github.io",
+    "title": "Vega-Altair: Declarative Visualization in Python — Vega-Altair 6.3.0.post4+gb2ca919d documentation"
+  },
+  "https://arxiv.org/abs/2310.06824": {
+    "description": "Large Language Models (LLMs) have impressive capabilities, but are prone to outputting falsehoods. Recent work has developed techniques for inferring whether a LLM is telling the truth by training probes on the LLM's internal activations. However, this line of work is controversial, with some authors pointing out failures of these probes to generalize in basic ways, among other conceptual issues. In this work, we use high-quality datasets of simple true/false statements to study in detail the structure of LLM representations of truth, drawing on three lines of evidence: 1. Visualizations of LLM true/false statement representations, which reveal clear linear structure. 2. Transfer experiments in which probes trained on one dataset generalize to different datasets. 3. Causal evidence obtained by surgically intervening in a LLM's forward pass, causing it to treat false statements as true and vice versa. Overall, we present evidence that at sufficient scale, LLMs linearly represent the truth or falsehood of factual statements. We also show that simple difference-in-mean probes generalize as well as other probing techniques while identifying directions which are more causally implicated in model outputs.",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "site": "arXiv.org",
+    "title": "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets"
+  },
+  "https://arxiv.org/abs/2602.02315": {
+    "description": "Large language models (LLMs) form implicit beliefs (posteriors over latent variables) from prompts, but we lack a mechanistic account of how these beliefs are encoded in representation space, how they update with new evidence, and how interventions reshape them. We study a controlled setting in which Llama-3.2 infers the parameters of a normal distribution from in-context samples. We show that parameter posteriors are encoded as curved manifolds in representation space, and trace how they evolve along the prompt. Standard linear steering moves representations off-manifold, inducing unintended, coupled changes, whereas geometry-aware methods preserve the target belief family. Our work demonstrates an example of linear field probing (LFP) as a principled approach to tile the data manifold and make interventions that respect the underlying geometry. Our results suggest that LLM beliefs are inherently geometric objects, and that globally linear representations are often inadequate abstractions.",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "site": "arXiv.org",
+    "title": "The Shape of Beliefs: Geometry, Dynamics, and Interventions along Representation Manifolds of Language Models' Posteriors"
+  },
+  "https://bevy.org/": {
+    "description": "Bevy is a refreshingly simple data-driven game engine built in Rust. It is free and open-source forever!",
+    "image": "https://bevy.org/assets/bevy_logo_fill.png",
+    "site": "bevy.org",
+    "title": "Bevy Engine"
+  },
+  "https://cuberule.com/": {
+    "description": "Identify your food based on the location of structural starch. Is a hot dog a sandwich? No, it's clearly a taco.",
+    "image": "https://cuberule.com/assets/the_cube_rule.png",
+    "site": "cuberule.com",
+    "title": "The Cube Rule"
+  },
+  "https://data.yorkopendata.org/dataset/aec02387-48b4-4517-a616-bdf14295275d/resource/bf5d633e-8531-499e-a2bb-c08b30578b5b/download/taxi-licensing-policy-review-raw-data.xlsx": null,
+  "https://developer.mozilla.org/en-US/docs/Web/API/HTMLScriptElement/defer": {
+    "description": "The defer property of the HTMLScriptElement interface is a boolean value that controls how the script should be executed. For classic scripts, if the defer property is set to true, the external script will be executed after the document has been parsed, but before firing DOMContentLoaded event. For module scripts, the defer property has no effect.",
+    "image": "https://developer.mozilla.org/mdn-social-image.46ac2375.png",
+    "site": "MDN Web Docs",
+    "title": "HTMLScriptElement: defer property - Web APIs | MDN"
+  },
+  "https://dioxuslabs.com/": {
+    "description": "A fullstack crossplatform app framework for Rust. Supports Web, Desktop, SSR, Liveview, and Mobile.",
+    "image": "https://dioxuslabs.com/assets/static/opengraph.png",
+    "site": "dioxuslabs.com",
+    "title": "Dioxus | Fullstack crossplatform app framework for Rust"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSc9kB3MgloJ0D2oMeNxBwKnnWnXwqajnEnvGJQaueug75_WcQ/viewform": {
+    "image": "https://lh4.googleusercontent.com/D7AMYEg4ssN7rg3BTeiTyj5FBTaRAK0myK3abfT2fUoZ_uSbzDSPDe7xHJEjJW4WO7JlfiuGTqfN9Co=w1200-h630-p",
+    "site": "Google Docs",
+    "title": "ASI stories"
+  },
+  "https://docs.google.com/presentation/d/1WfFY0LKg2ZRtnZ4eqQN31nBU0RjsF38w2vOoLVK8kFE/edit?usp=sharing": {
+    "description": "GROUPES LOCAUX Nos activités en France, et comment s’impliquer",
+    "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyIUjSkF-8nbv1AGZoM3wkv0vKZjoOXRR9ECH6PuwoBHr1xLIkDm3NKBvzZPQ7k2GsvS-ddBKLKJMfg61NfTGnUdI_ZekotgSQrLH_OcAr59lxWZo4r4=w1200-h630-p",
+    "site": "Google Docs",
+    "title": "Présentation Groupes Locaux PauseIA"
+  },
+  "https://en.wikipedia.org/wiki/Abstract_syntax_tree": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Abstract_syntax_tree_for_Euclidean_algorithm.svg/1280px-Abstract_syntax_tree_for_Euclidean_algorithm.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Abstract syntax tree - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Aligot": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bol_d%27aligot.jpg/1280px-Bol_d%27aligot.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Aligot - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Alonzo_Church": {
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a6/Alonzo_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Alonzo Church - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Android_Debug_Bridge": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Adb_on_Command_Prompt.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Android Debug Bridge - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Boids": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Boids_OpenGL_example.webm/500px-Boids_OpenGL_example.webm.jpg",
+    "site": "en.wikipedia.org",
+    "title": "Boids - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Cellulose": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Cellulose_Struktur_in_Sesselform.svg/1280px-Cellulose_Struktur_in_Sesselform.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Cellulose - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Confluence.svg/1280px-Confluence.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Church–Rosser theorem - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Curse_of_dimensionality": {
+    "site": "en.wikipedia.org",
+    "title": "Curse of dimensionality - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Cytolethal_distending_toxin": {
+    "image": "https://upload.wikimedia.org/wikipedia/en/8/8a/PDB_protein_1sr4_%28HdCDT%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Cytolethal distending toxin - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Dendrogram": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/UPGMA_Dendrogram_Hierarchical.svg/1280px-UPGMA_Dendrogram_Hierarchical.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Dendrogram - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Double_descent": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Double_descent_in_a_two-layer_neural_network_%28Figure_3a_from_Rocks_et_al._2022%29.png/1280px-Double_descent_in_a_two-layer_neural_network_%28Figure_3a_from_Rocks_et_al._2022%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Double descent - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Dyck_language": {
+    "site": "en.wikipedia.org",
+    "title": "Dyck language - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/FODMAP": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Inulin_strukturformel.svg/1280px-Inulin_strukturformel.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "FODMAP - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Haskell_Curry": {
+    "site": "en.wikipedia.org",
+    "title": "Haskell Curry - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Linear_least_squares#Applications": {
+    "site": "en.wikipedia.org",
+    "title": "Linear least squares - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Mindset#Fixed_and_growth_mindset": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fixed_versus_growth_mindset.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Mindset - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Monaco": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/1280px-Flag_of_Monaco.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "Monaco - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Neural_style_transfer": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mona_lisa_the_starry_night_o_lbfgs_i_content_h_720_m_vgg19_cw_100000.0_sw_30000.0_tv_1.0.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Neural style transfer - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Normal_form_(abstract_rewriting)": {
+    "site": "en.wikipedia.org",
+    "title": "Normal form (abstract rewriting) - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Private_Use_Areas": {
+    "site": "en.wikipedia.org",
+    "title": "Private Use Areas - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Security-Enhanced_Linux": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/SELinux_logo.svg/1280px-SELinux_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "en.wikipedia.org",
+    "title": "SELinux - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Spherical_cow": {
+    "site": "en.wikipedia.org",
+    "title": "Spherical cow - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Toast_sandwich": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/An_image_of_a_toast_sandwich%2C_shot_from_the_side.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Toast sandwich - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Vim_(text_editor": null,
+  "https://en.wikipedia.org/wiki/Vinculin": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Protein_VCL_PDB_1qkr.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "site": "en.wikipedia.org",
+    "title": "Vinculin - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Wikipedia:Walled_garden": {
+    "site": "en.wikipedia.org",
+    "title": "Wikipedia:Walled garden - Wikipedia"
+  },
+  "https://encadrer-ia-frontiere.fr/": {
+    "description": "Appel de directeurs d'établissements, chercheurs, enseignants et étudiants pour encadrer l'IA de frontière : lignes rouges, transparence, recherche en sûreté.",
+    "image": "https://encadrer-ia-frontiere.fr/share.png",
+    "site": "Appel de Paris-Saclay pour encadrer l'IA de frontière",
+    "title": "Appel de Paris-Saclay pour encadrer l'IA de frontière"
+  },
+  "https://forumaster.fr/": {
+    "description": "Le lien entre les étudiants de l'Institut Polytechnique de Paris et les entreprises responsables.",
+    "site": "forumaster.fr",
+    "title": "Forum Aster"
+  },
+  "https://fr.wikipedia.org/wiki/Baghrir": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Beghrir_%28Homemade%29.jpg/1280px-Beghrir_%28Homemade%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "site": "fr.wikipedia.org",
+    "title": "Baghrir — Wikipédia"
+  },
+  "https://fr.wikipedia.org/wiki/Classe_pr%C3%A9paratoire": {
+    "site": "fr.wikipedia.org",
+    "title": "Classe préparatoire — Wikipédia"
+  },
+  "https://fr.wikipedia.org/wiki/FODMAP": {
+    "site": "fr.wikipedia.org",
+    "title": "FODMAP — Wikipédia"
+  },
+  "https://github.com/BurntSushi/ripgrep": {
+    "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore - BurntSushi/ripgrep",
+    "image": "https://opengraph.githubassets.com/8667373fa2bf183523896796965be9f2bb42fe24b0c90a4af3962ed1e97ac36b/BurntSushi/ripgrep",
+    "site": "GitHub",
+    "title": "GitHub - BurntSushi/ripgrep: ripgrep recursively searches directories for a regex pattern while respecting your gitignore"
+  },
+  "https://github.com/ManimCommunity/manim": {
+    "description": "A community-maintained Python framework for creating mathematical animations.  - ManimCommunity/manim",
+    "image": "https://opengraph.githubassets.com/4c39537ac4b5dfb6d34875ddda2483f88a9b2c8c3bfcd388da6c8fac97d82cc1/ManimCommunity/manim",
+    "site": "GitHub",
+    "title": "GitHub - ManimCommunity/manim: A community-maintained Python framework for creating mathematical animations."
+  },
+  "https://github.com/blue-build/modules/issues/485": {
+    "description": "While installing my bluebuild image, I was confused for a long time because gdm would not start. After debugging for hours, I noticed that gdm did not start because the default systemd target was m...",
+    "image": "https://opengraph.githubassets.com/e86e8d6ab0e47ac87bae2a388fb234c1bf293dde0aa3992a47f13ef1a84499ff/blue-build/modules/issues/485",
+    "site": "GitHub",
+    "title": "[Systemd] Change the default target · Issue #485 · blue-build/modules"
+  },
+  "https://github.com/bokeh/bokeh/issues/14657": {
+    "description": "Software versions Python version : 3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 15.0.0 (clang-1500.1.0.2.5)] IPython version : 9.6.0 Tornado version : 6.5.2 NumPy version : 2.3.3 Bokeh version : 3.8...",
+    "image": "https://opengraph.githubassets.com/035cf132832509f416e3ceb0248582d1e7793d2f8c2fab9ace5fbcb1fb7d39d1/bokeh/bokeh/issues/14657",
+    "site": "GitHub",
+    "title": "JS error when using Composite ticker on dates: `best_ticker` is undefined · Issue #14657 · bokeh/bokeh"
+  },
+  "https://github.com/koaning/wigglystuff": {
+    "description": "A collection of creative AnyWidgets for Python notebook environments  - koaning/wigglystuff",
+    "image": "https://opengraph.githubassets.com/5c6d6c285aae06f6bc313b30506544947ccc11141a515b7fed995d835d857ec2/koaning/wigglystuff",
+    "site": "GitHub",
+    "title": "GitHub - koaning/wigglystuff: A collection of creative AnyWidgets for Python notebook environments"
+  },
+  "https://github.com/n8n-io/n8n": {
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. - n8n-io/n8n",
+    "image": "https://repository-images.githubusercontent.com/193215554/3cea2e13-a29e-4c00-b7c8-e108f696e07c",
+    "site": "GitHub",
+    "title": "GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+  },
+  "https://github.com/pola-rs/polars": {
+    "description": "Extremely fast Query Engine for DataFrames, written in Rust - pola-rs/polars",
+    "image": "https://opengraph.githubassets.com/9b46b977e7bac42332a7c3effa307fb636175ec2372c82f617d365efd86b1ffc/pola-rs/polars",
+    "site": "GitHub",
+    "title": "GitHub - pola-rs/polars: Extremely fast Query Engine for DataFrames, written in Rust"
+  },
+  "https://github.com/puushtab/radio-gaga": null,
+  "https://github.com/rambip": {
+    "description": "I am Antonin Peronnet @rambip\r\nIm am a computer/digital science student at Télécom Paris, France. - rambip",
+    "image": "https://avatars.githubusercontent.com/u/62420525?v=4?s=400",
+    "site": "GitHub",
+    "title": "rambip - Overview"
+  },
+  "https://github.com/rambip/curryparty": {
+    "description": "Playground to learn lambda-calculus in python. Contribute to rambip/curryparty development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/80b62ac0e3342e04107aace5f6d338d6077edf0b3969f86ff0aba8cd1f8480c0/rambip/curryparty",
+    "site": "GitHub",
+    "title": "GitHub - rambip/curryparty: Playground to learn lambda-calculus in python"
+  },
+  "https://github.com/rambip/jack-sparse-row": {
+    "description": "Contribute to rambip/jack-sparse-row development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/af1ff0729f821037d78b3bac1cb92099847f5a97782817e5f305da26fb8dd57a/rambip/jack-sparse-row",
+    "site": "GitHub",
+    "title": "GitHub - rambip/jack-sparse-row"
+  },
+  "https://github.com/rambip/linkstream-explorer": {
+    "description": "A web app to explore linkstreams (time-dependant graphs) - rambip/linkstream-explorer",
+    "image": "https://opengraph.githubassets.com/101a089b619cbf5b90ec219bc26a5c6d19424006fa14d6c9e2817a1b9e27274a/rambip/linkstream-explorer",
+    "site": "GitHub",
+    "title": "GitHub - rambip/linkstream-explorer: A web app to explore linkstreams (time-dependant graphs)"
+  },
+  "https://github.com/rambip/manim-widget": {
+    "description": "Manim in your notebooks, truly interactive, without the hassle. - rambip/manim-widget",
+    "image": "https://opengraph.githubassets.com/c10bc4ee1de6b734b398697e939da7c9dcc05ed99e1d3136da893b7d71e222c1/rambip/manim-widget",
+    "site": "GitHub",
+    "title": "GitHub - rambip/manim-widget: Manim in your notebooks, truly interactive, without the hassle."
+  },
+  "https://github.com/rambip/rafty/blob/main/README.md": {
+    "description": "Contribute to rambip/rafty development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/52425b6149f7a24ce5132f536d591cbcd6607c2cabc5b57103e8fb6d27d4541d/rambip/rafty",
+    "site": "GitHub",
+    "title": "rafty/README.md at main · rambip/rafty"
+  },
+  "https://github.com/rambip/sketch-vectorization": {
+    "description": "Turn you hand-drawn sketch into a SVG ! Contribute to rambip/sketch-vectorization development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/dcfe43d38fd386530030f716526bdcadb337b1734e45e43632107641a74a7407/rambip/sketch-vectorization",
+    "site": "GitHub",
+    "title": "GitHub - rambip/sketch-vectorization: Turn you hand-drawn sketch into a SVG !"
+  },
+  "https://github.com/rambip/sketch-vectorization/tree/main/notebooks/": {
+    "description": "Turn you hand-drawn sketch into a SVG ! Contribute to rambip/sketch-vectorization development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/dcfe43d38fd386530030f716526bdcadb337b1734e45e43632107641a74a7407/rambip/sketch-vectorization",
+    "site": "GitHub",
+    "title": "sketch-vectorization/notebooks at main · rambip/sketch-vectorization"
+  },
+  "https://github.com/rambip/sketch-vectorization/tree/main/notebooks/__marimo": null,
+  "https://github.com/sharkdp/fd": {
+    "description": "A simple, fast and user-friendly alternative to 'find' - sharkdp/fd",
+    "image": "https://opengraph.githubassets.com/a6982e2a6706dcac5b619d160eec6599174fb7563eb12215040b75a8c945ae22/sharkdp/fd",
+    "site": "GitHub",
+    "title": "GitHub - sharkdp/fd: A simple, fast and user-friendly alternative to 'find'"
+  },
+  "https://github.com/sxyazi/yazi": {
+    "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O. - sxyazi/yazi",
+    "image": "https://repository-images.githubusercontent.com/663900193/c1f495b1-8d69-4dba-a7e3-dbfde3a817f6",
+    "site": "GitHub",
+    "title": "GitHub - sxyazi/yazi: 💥 Blazing fast terminal file manager written in Rust, based on async I/O."
+  },
+  "https://github.com/woodrush/lambda-8cc": {
+    "description": "x86 C compiler written in untyped lambda calculus. Contribute to woodrush/lambda-8cc development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/fb9621cc996e97e20143e206aff0705091607c211d73d2b8072c352679a0475c/woodrush/lambda-8cc",
+    "site": "GitHub",
+    "title": "GitHub - woodrush/lambda-8cc: x86 C compiler written in untyped lambda calculus"
+  },
+  "https://huggingface.co/datasets/OmniSVG/MMSVG-Icon": {
+    "description": "Dataset with 904k rows (Image, Text). Explore, preview and download it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/OmniSVG/MMSVG-Icon.png",
+    "site": "huggingface.co",
+    "title": "OmniSVG/MMSVG-Icon · Datasets at Hugging Face"
+  },
+  "https://ivanceras.github.io/svgbob/": {
+    "description": "Convert your ascii diagram scribbles into happy little SVG",
+    "site": "svgbob",
+    "title": "Svgbob"
+  },
+  "https://just.systems/": {
+    "site": "just.systems",
+    "title": "Just: A Command Runner"
+  },
+  "https://lesswrong.com": {
+    "description": "A community blog devoted to refining the art of rationality",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "site": "lesswrong.com",
+    "title": "LessWrong"
+  },
+  "https://logseq.com/": {
+    "description": "A privacy-first, open-source platform for knowledge management and collaboration.",
+    "image": "https://asset.logseq.com/static/img/social-banner-230118.png",
+    "site": "logseq",
+    "title": "A privacy-first, open-source knowledge base"
+  },
+  "https://luma.com/2q0n7c9p": {
+    "description": "La fenêtre se referme pour agir sur la trajectoire de l'IA frontière. Pourquoi?\nBeaucoup d'encre a déjà coulé sur le sujet de l'IA et sur la manière dont elle…",
+    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gn/befb85fb-8b93-4591-8f77-1be8b12b90c6.png",
+    "site": "luma.com",
+    "title": "[MAD × Télécom IA] IA: où en sommes-nous? · Luma"
+  },
+  "https://marimo.io": {
+    "description": "Explore data and build apps seamlessly with marimo, a next-generation Python notebook.",
+    "image": "https://marimo.io/og.png",
+    "site": "marimo.io",
+    "title": "marimo | a next-generation Python notebook"
+  },
+  "https://marimo.io/": {
+    "description": "Explore data and build apps seamlessly with marimo, a next-generation Python notebook.",
+    "image": "https://marimo.io/og.png",
+    "site": "marimo.io",
+    "title": "marimo | a next-generation Python notebook"
+  },
+  "https://medium.com/@osk42/outlines-as-the-center-of-all-formats-0b56088eab32": {
+    "description": "In this article, I explain why I consider outlines (nested indented bullet lists) are at the middle of every type of information, meaning…",
+    "image": "https://miro.medium.com/v2/resize:fit:1200/1*3a2OH7ZGpJW1Ny4_EzplzQ.png",
+    "site": "Medium",
+    "title": "Outlines as the center of all formats"
+  },
+  "https://mise.jdx.dev/": {
+    "description": "Install a project's tools, set its environment variables, and run its tasks from one mise.toml that works in your shell, editor, and CI.",
+    "image": "https://mise.jdx.dev/social/18d64ec36ba0a6df.png",
+    "site": "mise-en-place",
+    "title": "Dev tools, env vars, and tasks in one CLI | mise-en-place"
+  },
+  "https://ncase.me/nutshell/": {
+    "description": "a tool to let your readers dive into details",
+    "image": "https://ncase.me/nutshell/pics/thumbnail.png",
+    "site": "ncase.me",
+    "title": "Nutshell: make expandable, embeddable explanations"
+  },
+  "https://nouvellemachine.com/song": {
+    "description": "Une chanson sur l'IA, en sept langues. A song about AI, in seven languages.",
+    "image": "https://nouvellemachine.com/img/clip-fr.jpg",
+    "site": "Nouvelle Machine",
+    "title": "Un cerveau artificiel — le clip"
+  },
+  "https://ochafik.com/openscad2/#H4sIAAAAAAAAA41WW4/iNhT+K5a7lTIhGRKuO6BoO+x2pH2YqrvdlodMhEzigEOwke0MMDT97ZUdcoEwVYOE4nM/32cf5wR3iKOtgJMTRKEkr/h3JNdwAru7FB1XnGU0uhchiqAFY4xkxrGAEx+m6O1oZ5QwCgMLCpbxUCtOcPeuf8ioxFTCCYyQRMADHNFIGI4FhhYYOubgbvpCt0ySVyQJo6JlofTKIspSDJYYRQZfEGoBvmCZtMD6DpxeKAAARCSOMcc0xEYlU094TAmNMDfW3toC3Ds7foip5zo6/PuWKtGVYf5C80ZFku0xN+hCSBRuRJVYckRFiiQ2fMcCjgVsN7grVI0srsoybKWIGQcGAR7wnUkZWfk3mmrFJ2a/TKAeDdRAQ9i7rrzbBU8ZDRXcQDIQcowkBggIQlcpBiHaYCBSEuKqSSVaaJHBUUQyYYE1Jqu1rPrVu+ISd85kWd+DqrFZ3ntcXbOgk2gqzmlvsNaGwy6ta9AvEmRLbPiFjdmzQP1W5Ov0gmb8/CbvGo2FayRV/YWz5zpn3yKsNyzXpZSu8AJppD3gjkptVMkaFt3BhW/IUsaF59e1ncl3A+tS5iq8mzJX27Vk2q4QBRepbvCpsxu+c//RAs79SP0NmvA2NslQlXBBUv3W3NygH7ToL7fNg2Mb7kfHPgNj9u+6vWpBzu3cvbsNCja6PW1YUHFtXTRUgOqTVix9sNXQ8hNz0CH/e0/0jHqcVd2V4BV13w/VXz0RauRqVwv0VcZ2fDVfd8b+v46exjgpML4BcQOmxBybPec2muUW35v9TnJ94i5XddnAAwOn0xjovnYPzOpc3I7Q7baq6rhVYU3LWzC3qQHtqTC8brIYBGNzoCFQx8EJroflC72KMi6jNNk431Ia9z3GGwW9OxkFt+4DpW9hfkEtxpsz9TAPLIgPO8blE+NbJHtf4ASK1xW8FPe1WKYwt+ArwXt1s6dsJeAkRqnAFkzRkWVSibcswnACt1kqibrfWZjVZjgiknE4kTzDRSRcrcJMSLYlb6UkV5d7mqKdwNHnSvcDLdUnQaCVKhT8KX6Ixr0QWlCs2f7xoD4Ziogpofi3bLvEvKwgt+CO47KDZZrxNRLqy+Lv2R//yJM9tb1PyyT4tJw/2tP5n4ds/hhv5Djx41H8DR3RcTFg8ZcP81mczGcsTvzEt6eHDB2fD2odf1Oyh1/R0Z7Go79+YfF8lvjLJzl+PiT+z6tiPZ8p/Xz29QeL5XcVVf3s6SFAx6+P85kcI8ziRD6f2Nsh+J48L1Cu4m4+wzz/F7dk2jBcCQAA": {
+    "site": "ochafik.com",
+    "title": "OpenSCAD Playground has moved"
+  },
+  "https://openscad.org/documentation.html": {
+    "site": "openscad.org",
+    "title": "OpenSCAD - Documentation"
+  },
+  "https://oulipo.net/fr/oulipiens/o": {
+    "description": "Qu'est-ce que l'Oulipo ? par Marcel Bénabou & Jacques Roubaud OULIPO ? Qu'est ceci ? Qu'est cela ? Qu'est-ce que OU ? Qu'est-ce que LI ? Qu'est-ce que PO ? OU c'est OU…",
+    "image": "https://oulipo.net/images/meta.jpg",
+    "site": "Oulipo",
+    "title": "O | Oulipo"
+  },
+  "https://pauseai.info/": {
+    "description": "We are risking human extinction. We need to pause AI development, right now.",
+    "image": "https://pauseai.info/Cover.jpg",
+    "site": "PauseAI",
+    "title": "We need to Pause AI"
+  },
+  "https://pauseia.fr": {
+    "description": "Don’t let AI destroy us, let’s act now.",
+    "image": "https://pauseia.fr/Cover.jpg",
+    "site": "Pause IA",
+    "title": "Pause AI"
+  },
+  "https://pauseia.fr/fr/groupes-locaux": {
+    "description": "Trouvez un groupe local Pause IA près de chez vous ou créez-en un pour agir concrètement en faveur d'une pause sur l'intelligence artificielle.",
+    "image": "https://pauseia.fr/Cover.jpg",
+    "site": "Pause IA",
+    "title": "Groupes locaux : agir près de chez vous | Pause IA"
+  },
+  "https://pauseia.fr/fr/perte-de-controle#presse": {
+    "description": "L’IA dépasse désormais les humains en sécurité informatique, et les chercheurs qui les entraînent ne les maîtrisent plus. Relayez notre appel à un moratoire mondial sur le développement des IA de pointe.",
+    "image": "https://pauseia.fr/Cover.jpg",
+    "site": "Pause IA",
+    "title": "Nous sommes au bord de la perte de contrôle : réagissons"
+  },
+  "https://pauseia.rambip.fr/": {
+    "image": "https://pauseia.rambip.fr/join-pauseia.jpg",
+    "site": "pauseia.rambip.fr",
+    "title": "Soutenez mon combat"
+  },
+  "https://piaf-saclay.org/": {
+    "description": "Le PIAF est une association qui réunit des étudiants du plateau de Saclay autour de l'intelligence artificielle fiable. Groupe de lecture, conférences, et bien d'autres projets.",
+    "image": "https://piaf-saclay.org/piaf.png",
+    "site": "piaf-saclay.org",
+    "title": "PIAF"
+  },
+  "https://piaf-saclay.org/evenements-passes.html": {
+    "description": "Le PIAF est une association qui réunit des étudiants du plateau de Saclay autour de l'intelligence artificielle fiable. Groupe de lecture, conférences, et bien d'autres projets.",
+    "image": "https://piaf-saclay.org/piaf.png",
+    "site": "piaf-saclay.org",
+    "title": "PIAF"
+  },
+  "https://plato.stanford.edu/entries/church-turing/": {
+    "site": "plato.stanford.edu",
+    "title": "The Church-Turing Thesis (Stanford Encyclopedia of Philosophy)"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12185622/pdf/10620_2025_Article_9068.pdf": {
+    "site": "pmc.ncbi.nlm.nih.gov",
+    "title": "Preparing to download ..."
+  },
+  "https://pomax.github.io/bezierinfo/": {
+    "description": "A detailed explanation of Bézier curves, and how to do the many things that we commonly want to do with them.",
+    "image": "https://pomax.github.io/bezierinfo/images/og-image.png",
+    "site": "pomax.github.io",
+    "title": "A Primer on Bézier Curves"
+  },
+  "https://rambip.github.io": {
+    "site": "rambip.github.io",
+    "title": "Rambip's website"
+  },
+  "https://rambip.github.io/assets/career/cv_en.pdf": null,
+  "https://rambip.github.io/minimal_design.py.html": {
+    "site": "rambip.github.io",
+    "title": "My essay on minimalist design"
+  },
+  "https://regex101.com/": {
+    "description": "Build, test, debug and convert regex with live matches, railroad diagrams, explanations and AI assistance. Supports JavaScript, Python, Java, PCRE2 and more.",
+    "image": "https://regex101.com/preview/",
+    "site": "regex101",
+    "title": "regex101: Online Regex Tester, Builder, Converter & Debugger"
+  },
+  "https://rottencandy.github.io/blog/fedora-nix/": {
+    "description": "When you want to have your cake and eat it too",
+    "site": "rottencandy.github.io",
+    "title": "How to install nix on Fedora Workstation"
+  },
+  "https://scientificpsychology.in/basal-ganglia/": {
+    "description": "The Basal Ganglia is one of the most functionally complex and structurally intricate components of the human brain. It plays a central role in movement control, learning, motivation, and emotional processing. Once thought to only regulate voluntary movement, modern neuroscience has revealed its critical involvement in habit formation, decision-making, and even neuropsychiatric disorders (DeLong &",
+    "image": "https://scientificpsychology.in/wp-content/uploads/2025/01/Smaller-Scientific_Psychology_Logo.png",
+    "site": "Scientific Psychology -",
+    "title": "Basal Ganglia - Scientific Psychology"
+  },
+  "https://sckathach.github.io": {
+    "description": "My (Thomas Winninger) personal website.",
+    "site": "Thomas Winninger",
+    "title": "Thomas Winninger"
+  },
+  "https://syncthing.net/": {
+    "site": "syncthing.net",
+    "title": "Syncthing"
+  },
+  "https://theconversation.com/now-i-am-become-death-the-destroyer-of-worlds-the-bhagavad-gita-explained-214365": {
+    "description": "What constitutes righteous action in the face of moral ambiguity and the inevitability of violence?  This question is at the heart of The Bhagavad Gita.",
+    "image": "https://images.theconversation.com/files/553181/original/file-20231011-29-nersi7.jpg?ixlib=rb-4.1.1&rect=19%2C120%2C1392%2C695&q=45&auto=format&w=1356&h=668&fit=crop",
+    "site": "The Conversation",
+    "title": "‘Now I am become Death, the Destroyer of Worlds’ – the Bhagavad Gita explained"
+  },
+  "https://trackslesstravelled.com/styx-tall-trees-tasmania/": {
+    "description": "The Styx Tall Trees Conservation Area is the ultimate place to see the tallest trees in Tasmania. Keep reading for more information.",
+    "image": "https://trackslesstravelled.com/wp-content/uploads/2022/11/Styx-Tall-Trees-Forest-Reserve-Feature.jpg",
+    "site": "Tracks Less Travelled",
+    "title": "Styx Tall Trees Forest Reserve | Exploring Tasmania's Tallest Trees"
+  },
+  "https://transformer-circuits.pub/2026/emotions/index.html": {
+    "site": "transformer-circuits.pub",
+    "title": "Emotion Concepts and their Function in a Large Language Model"
+  },
+  "https://typst.app/": {
+    "description": "Typst is the new foundation for documents. Sign up now and experience limitless power to write, create, and automate anything that you can fit on a page.",
+    "image": "https://typst.app/assets/social.png",
+    "site": "Typst",
+    "title": "Typst: The new foundation for documents"
+  },
+  "https://typst.app/universe/": {
+    "description": "Automate and extend your Typst documents with the curated selection of templates and packages on Typst Universe. Find everything from a thesis template to presentation...",
+    "image": "https://typst.app/assets/social.png",
+    "site": "Typst",
+    "title": "Typst Universe"
+  },
+  "https://us.docs.wps.com/module/common/preview/?sid=sIIS95rToAcW2x7AG": {
+    "site": "us.docs.wps.com",
+    "title": "WPS 365"
+  },
+  "https://wooorm.com/write-music/": {
+    "description": "Visualise sentence length",
+    "image": "https://raw.githubusercontent.com/wooorm/write-music/main/screenshot.png",
+    "site": "wooorm.com",
+    "title": "write-music"
+  },
+  "https://www-sop.inria.fr/reves/Basilic/2016/FLB16/fidelity_simplicity.pdf": null,
+  "https://www.antischeming.ai/": {
+    "description": "Apollo Research & OpenAI find that anti-scheming training in frontier AI models significantly reduced covert behaviours, but did not eliminate them.",
+    "image": "http://static1.squarespace.com/static/6883977a51f5d503d441fd68/t/68c7d385ef06e57ef2decbe1/1757926277708/Group+46.png?format=1500w",
+    "site": "Anti-Scheming",
+    "title": "Anti-Scheming"
+  },
+  "https://www.blender.org/download/releases/5-0/": null,
+  "https://www.effectivealtruism.org/": {
+    "description": "Explore how effective altruism can help you do more good with your time, money and career, from learning about key ideas to finding ways to take action.",
+    "image": "https://www.effectivealtruism.org/preview-2.jpg",
+    "site": "effectivealtruism.org",
+    "title": "Effective Altruism | Find the best ways to help others"
+  },
+  "https://www.getgrist.com/": {
+    "description": "Grist combines a familiar spreadsheet interface with a relational database. Compose connected tables, cards, dashboards, reports and workflows—with or without AI.",
+    "image": "https://www.getgrist.com/wp-content/uploads/2026/04/thumbnail.png",
+    "site": "Grist",
+    "title": "Grist | Compose Team Apps & Dashboards from Your Data (Relational Spreadsheet)"
+  },
+  "https://www.lesswrong.com/": {
+    "description": "A community blog devoted to refining the art of rationality",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "site": "lesswrong.com",
+    "title": "LessWrong"
+  },
+  "https://www.lesswrong.com/posts/F8sfrbPjCQj4KwJqn/the-sun-is-big-but-superintelligences-will-not-spare-earth-a": {
+    "description": "• \ni.\nA common claim among e/accs is that, since the solar system is big, Earth will be left alone by superintelligences. A simple rejoinder is tha…",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "site": "lesswrong.com",
+    "title": "The Sun is big, but superintelligences will not spare Earth a little sunlight — LessWrong"
+  },
+  "https://www.lesswrong.com/posts/gtk2KqEtedMi7ehxN?commentId=JiAevyygcifE3Whiw": {
+    "description": "Comment by rambip - Examples I can relate to:\n- Fixing this keyboard issue that would lead to type the wrong accent each time, or any kind of quick software fix. \n- buying a bigger cupboard / a pan\n- setting up a whiteboard in your room\n- unsubscribe from this spammy mailing-list\n\nBut while I agree they are satisfying and fun to look into, I don't think they are the main point of the article, far from it. First, they DO require willpower. While fixing your wobbly chair or unsubscribing from your mailing list does not take you a lot of energy and time, you first need to a) notice this is a problem b) decide to fix it and c) create a plan to actually fix it. These 3 phases require a lot of willpower. As evidence, they are phases of my life (when I am rested, motivated and in a good social environment) where I can fix multiple such problems in a single day. But they are phases where I can't do once, It's just too tiring intellectually.\nSecond, such low-hanging fruits are pretty rare. Most problems are hard to fix, and require careful planning and try/error. The reason why they are important though, is that fixing these \"easy problems\" set the right dynamic to try fix more challenging ones.\nAnd last, focusing on the cheap wins in this way underplays the importance of habits. The number one reason why it is hard to fix your chair is that you took the habit of using it anyway. The reason why you won't buy this cupboard is that you are used to the smaller impracticable one. When I analyze all the examples the author cites with this glance (breaking habits -> new dynamic), I see that they are very similar. And very often, a series of \"cheap wins\" adds up to a full transformation.",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "site": "lesswrong.com",
+    "title": "Do One New Thing A Day To Solve Your Problems — LessWrong"
+  },
+  "https://www.lesswrong.com/posts/jGuXSZgv6qfdhMCuJ/refusal-in-llms-is-mediated-by-a-single-direction": {
+    "description": "This work was produced as part of Neel Nanda's stream in the ML Alignment & Theory Scholars Program - Winter 2023-24 Cohort, with co-supervision from…",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/jGuXSZgv6qfdhMCuJ/stkzcp2lava7rocmohqv",
+    "site": "lesswrong.com",
+    "title": "Refusal in LLMs is mediated by a single direction — LessWrong"
+  },
+  "https://www.lesswrong.com/posts/mpbtk2xBjqjL7p5uQ/personal-development-system-winning-repeatedly-and-growing": {
+    "description": "“Goals are for people who care about winning once. Systems are for people who care about winning repeatedly.”  • —James Clear …",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+    "site": "lesswrong.com",
+    "title": "Personal Development System: Winning Repeatedly and Growing Effectively With The BIG4 — LessWrong"
+  },
+  "https://www.linkedin.com/in/antonin-peronnet/": null,
+  "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/": {
+    "site": "nationalarchives.gov.uk",
+    "title": "Open Government Licence"
+  },
+  "https://www.oulipo.net/fr/99-notes-preparatoires-aux-99-notes-preparatoires": {
+    "description": "1. Qu’est-ce que le potentiel ? 2. […]",
+    "image": "https://oulipo.septembre.io/sites/default/files/cover/2014-04-24_14.14.14.jpg",
+    "site": "Oulipo",
+    "title": "99 notes préparatoires aux 99 notes préparatoires | Oulipo"
+  },
+  "https://www.photoprism.app/": {
+    "description": "AI-powered, privacy-first, self-hosted app for browsing, organizing, and sharing photos and videos",
+    "image": "https://i.photoprism.app/prism?cover=64&style=centered+dark",
+    "site": "PhotoPrism",
+    "title": "PhotoPrism: Browse Your Life in Pictures"
+  },
+  "https://www.themesystem.com/": {
+    "description": "The highly customizable journal that helps you create the life you want to live",
+    "image": "https://framerusercontent.com/images/6fr2mvqMBj18W2wIKImdStJOEFc.png",
+    "site": "themesystem.com",
+    "title": "The Theme System Journal by Cortex Brand"
+  },
+  "https://www.videolan.org/videolan/events/": {
+    "image": "https://www.videolan.org/images/og/videolan-events.jpg",
+    "site": "VideoLAN",
+    "title": "The events"
+  },
+  "https://xkcd.com/2797/": {
+    "image": "https://imgs.xkcd.com/comics/actual_progress_2x.png",
+    "site": "xkcd",
+    "title": "Actual Progress"
+  },
+  "https://zed.dev": {
+    "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "image": "https://zed.dev/img/home/og.webp",
+    "site": "Zed",
+    "title": "Zed — Your last next editor"
+  }
+}

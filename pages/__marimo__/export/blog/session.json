@@ -1,0 +1,47 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "0a0a12640db5dd633ab0bd8fec57d9ce",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "da7e6fe547b2e587d70de3b3cfdd063f",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"blog\">Blog</h1></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "MJUe",
+   "code_hash": "2b8000e1558fe6ec22758cc86cc1e2fb",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li><a href=\"/minimal_design.py.html\">My essay on minimalist design</a></li>\n<li><a href=\"/journal_2026_01_05.py.html\">Vous reprendrez bien un peu de No\u00ebl ?</a></li>\n<li><a href=\"/journal_2026_01_01.py.html\">My new year Theme</a></li>\n<li><a href=\"/journal_2025_12_26.py.html\">Me and AI, a short summary</a></li>\n<li><a href=\"/journal_2025_12_22.py.html\">Rush</a></li>\n<li><a href=\"/journal_2025_12_21.py.html\">Nonsense</a></li>\n<li><a href=\"/journal_2025_12_20.py.html\">Sick sucks</a></li>\n<li><a href=\"/journal_2025_12_19.py.html\">Written by hand</a></li>\n<li><a href=\"/journal_2025_12_18.py.html\">Tong twisters</a></li>\n<li><a href=\"/journal_2025_12_17.py.html\">La Louve</a></li>\n<li><a href=\"/journal_2025_12_16.py.html\">Debugging: Learning things the hard way</a></li>\n<li><a href=\"/journal_2025_12_15.py.html\">Go hug a tree</a></li>\n<li><a href=\"/journal_2025_12_14.py.html\">Fix yourself, then the world</a></li>\n<li><a href=\"/journal_2025_12_13.py.html\"></a></li>\n<li><a href=\"/journal_2025_12_12.py.html\">Bullet points</a></li>\n<li><a href=\"/journal_2025_12_11.py.html\">OpenSource part 1: The AHAH moment</a></li>\n<li><a href=\"/journal_2025_12_10.py.html\">The beginning</a></li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

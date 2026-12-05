@@ -3,6 +3,7 @@ run = [
     "mkdir -p web/assets",
     "rm -r web/*",
     "cp -r assets web/assets",
+    "cp -r static/. web/",
 ]
 
 [tasks.sync]

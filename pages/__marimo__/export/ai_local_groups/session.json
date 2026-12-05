@@ -1,0 +1,34 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "setup",
+   "code_hash": "49a06144ce22c06c983f3a323de86438",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hbol",
+   "code_hash": "cee70151e15ad6174cf8aea257793391",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"pauseias-local-groups\">PauseIA's local groups</h1>\n<span class=\"paragraph\">From August to November 2026, I led the local initiatives team of <a href=\"https://pauseia.fr\" rel=\"noopener noreferrer\" target=\"_blank\">PauseIA</a>, the French branch of PauseAI.</span>\n<span class=\"paragraph\">I organized the PauseAI action week in Paris, Grenoble, Clermont-Ferrand, P\u00e9rigueux, Toulouse, Lille and Bordeaux.</span>\n<div class=\"frame-crop\"><iframe src=\"https://pauseia.fr/fr/groupes-locaux\" title=\"PauseIA's local groups, on pauseia.fr\" loading=\"lazy\"></iframe></div>\n\n<span class=\"paragraph\"><a href=\"https://pauseia.fr/fr/groupes-locaux\" rel=\"noopener noreferrer\" target=\"_blank\">PauseIA's local groups page</a>.</span>\n<span class=\"paragraph\"><a href=\"https://pauseia.fr/fr/perte-de-controle#presse\" rel=\"noopener noreferrer\" target=\"_blank\">17 articles</a> appeared in the media.</span>\n<span class=\"paragraph\">In October 2026, I presented the campaign to the local groups: what we do, how a campaign,\na workshop or a flyering session is organized, how the team supports the groups' autonomy, and\nthe tools we work with.</span>\n<h2 id=\"slides\">Slides</h2>\n<div class=\"embed\"><iframe src=\"https://docs.google.com/presentation/d/1WfFY0LKg2ZRtnZ4eqQN31nBU0RjsF38w2vOoLVK8kFE/embed?start=false&amp;loop=false\" title=\"Slides: PauseIA's local groups\" allowfullscreen></iframe></div>\n\n<span class=\"paragraph\"><a href=\"https://docs.google.com/presentation/d/1WfFY0LKg2ZRtnZ4eqQN31nBU0RjsF38w2vOoLVK8kFE/edit?usp=sharing\" rel=\"noopener noreferrer\" target=\"_blank\">Open the slides in Google Slides</a>, or <a href=\"/slides/pauseia-groupes-locaux.pdf\">download them as a PDF</a>.</span>\n<span class=\"paragraph\"><a href=\"https://www.youtube.com/watch?v=eZKJqJhNxK8\" rel=\"noopener noreferrer\" target=\"_blank\">Watch the presentation on YouTube</a> (in French).</span></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

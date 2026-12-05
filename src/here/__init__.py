@@ -55,7 +55,18 @@ class Embed:
         children: Sequence["Embed"] = [],
         url=None,
         include: Sequence[FileState] = [],
+        source: bool = True,
+        label: str | None = None,
+        listed: bool = True,
+        links: Sequence[tuple[str, str]] = (),
     ):
+        # `source`: offer the notebook for download / "open in marimo".
+        # `label`: its name in the nav (by default, its title); `listed`:
+        # whether it is in the nav; `links`: other links beside its children.
+        self.source = source
+        self.label = label or title.lstrip("# ") or Path(path).stem
+        self.listed = listed
+        self.links = tuple(links)
         self.path = Path(path)
         self.app = app
         self.children = tuple(children)
@@ -89,8 +100,23 @@ class Embed:
         source = self.path.read_text()
         return source.replace("with app.setup(hide_code=True):", seed_code.getvalue())
 
+    def named(self, label: str) -> "Embed":
+        """This page, called `label` in the nav."""
+        self.label = label
+        return self
+
+    def hidden(self) -> "Embed":
+        """This page, built but left out of the nav."""
+        self.listed = False
+        return self
+
+    @property
+    def href(self) -> str:
+        """The page's link: `ai/index.html` is `/ai`."""
+        return "/" + self.url.removesuffix("index.html").rstrip("/")
+
     def _repr_html_(self):
-        return f'<a href="/{self.url}">{self.title}</a>'
+        return f'<a href="{self.href}">{self.title}</a>'
 
 
 def asset(relative_path: str):
