@@ -62,7 +62,7 @@
             </script>
             {% endif %}
             {% for id, code_block, output, std_output in content %}
-            <section class="cell" id="cell-{{ id }}">
+            <section class="cell{% if id in slides %} {{ slides[id] }}{% endif %}" id="cell-{{ id }}">
             {% if code_block %}{{ code_block }}{% endif %}
             {% if output %}<div class="cell-output">{{ output }}</div>{% endif %}
             {% if std_output %}<pre class="stdout">{{ std_output }}</pre>{% endif %}

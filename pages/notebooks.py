@@ -29,6 +29,16 @@ with app.setup(hide_code=True):
         label="sketchy",
         url="sketchy.html",
     )
+    # A course presentation, copied with its drawings and slides layout. It
+    # needs igraph and wigglystuff, so its snapshot is made with the course's
+    # own environment and only rendered here.
+    SCALE_FREE = Embed(
+        Path(__file__).parent / "intrinsic_scale_free/presentation.py",
+        None,
+        "Scale-free networks from intrinsic fitness",
+        label="scale-free",
+        url="intrinsic_scale_free.html",
+    )
 
     def page_():
         return Embed(
@@ -41,6 +51,7 @@ with app.setup(hide_code=True):
                 distil.page_().named("distil"),
                 SKETCHY,
                 rubiks.page_().named("rubiks"),
+                SCALE_FREE,
             ],
             label="notebooks",
         )
@@ -85,6 +96,12 @@ def _():
 @app.cell
 def _():
     rubiks.page_()
+    return
+
+
+@app.cell
+def _():
+    SCALE_FREE
     return
 
 

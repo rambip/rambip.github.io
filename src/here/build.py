@@ -20,6 +20,7 @@ from typing import Protocol
 import lzstring
 import marimo_website_api.adapter as mw
 from jinja2 import Template
+from marimo._ast.parse import parse_notebook
 from pygments import highlight
 from pygments.formatters.html import HtmlFormatter
 from pygments.lexers.python import PythonLexer
@@ -104,8 +105,14 @@ def _table(element: mw.Element) -> str:
     )
 
 
-def _html(node: mw.Node, snapshot: mw.Snapshot, warned: bool = False) -> str:
-    """`node` as HTML; `warned` when an enclosing element already has a warning."""
+def _html(
+    node: mw.Node,
+    snapshot: mw.Snapshot,
+    skipped: set[str] = set(),
+    warned: bool = False,
+) -> str:
+    """`node` as HTML; `warned` when an enclosing element already has a
+    warning. Cells in `skipped` are not shown, so they need no warning."""
     if isinstance(node, str):
         return node
     if node.tag == "marimo-table":
@@ -114,9 +121,11 @@ def _html(node: mw.Node, snapshot: mw.Snapshot, warned: bool = False) -> str:
     # it, and link to the first cell that may be out of date. Elements of a
     # form or batch share the warning of the whole.
     affected = [] if warned else snapshot.cells_affected_by(node)
+    affected = [c for c in affected if c.id not in skipped]
     start = "".join(f' {k}="{html.escape(v)}"' for k, v in node.attributes.items())
     children = "".join(
-        _html(child, snapshot, warned or bool(affected)) for child in node.children
+        _html(child, snapshot, skipped, warned or bool(affected))
+        for child in node.children
     )
     element = f"<{node.tag}{start}>{children}</{node.tag}>"
     if not affected:
@@ -161,22 +170,46 @@ def _nav(page: Page, root: Page, parents: dict[str, Page]) -> list[Node]:
     return [node(root)]
 
 
+def _slide_kinds(path: Path, cells: Sequence[mw.Cell]) -> dict[str, str]:
+    """The kind of each cell in the notebook's slides layout, if it has one:
+    "slide" (the default), "fragment" (of the previous slide), "skip", ...
+
+    The layout lists one entry per cell, in file order.
+    """
+    layout = parse_notebook(path.read_text()).app.options.get("layout_file")
+    if not layout:
+        return {}
+    data = json.loads((path.parent / layout).read_text())
+    if data["type"] != "slides":
+        return {}
+    entries = data["data"]["cells"]
+    return {cell.id: e.get("type", "slide") for cell, e in zip(cells, entries)}
+
+
 def _content(page: Page, store: mw.FolderStore):
-    """The cells of `page` as (id, code, output, stdout), and its widget models."""
+    """The cells of `page` as (id, code, output, stdout), its widget models,
+    and the class of each cell in a slides layout: "slide" for the cells that
+    start one, "fragment" for those that add to it.
+
+    Cells a slides layout skips are left out: they are not part of the talk.
+    """
     snapshot = mw.load(page.path)
     assert not snapshot.stale, (
         f"{page.path} changed since its last run: run `python -m here.build {page.path}`"
     )
+    kinds = _slide_kinds(page.path, snapshot.cells)
+    skipped = {id for id, kind in kinds.items() if kind == "skip"}
     # Setup cells show nothing in marimo; molab adds its own widget there.
-    cells = [c for c in snapshot.cells if c.id != "setup"]
+    cells = [c for c in snapshot.cells if c.id != "setup" and c.id not in skipped]
     content: list[tuple[str, str | None, str | None, str]] = []
     for cell in cells:
         code = None
-        if not cell.config.get("hide_code") and not cell.config.get("disabled"):
+        hidden = cell.config.get("hide_code") or cell.config.get("disabled")
+        if not hidden and cell.code.strip():
             code = highlight(cell.code, _LEXER, _FORMATTER)
         # Errors (mostly `mo.stop`) are left out, as marimo's app view does.
         output = "".join(
-            _html(node, snapshot)
+            _html(node, snapshot, skipped)
             for o in cell.outputs
             if "application/vnd.marimo+error" not in o.formats
             for node in mw.output_nodes(o, store)
@@ -191,7 +224,14 @@ def _content(page: Page, store: mw.FolderStore):
         content.append((cell.id, code, output, stdout))
     outputs = [o for cell in cells for o in cell.outputs]
     models = mw.widget_models_html(mw.widget_models_used_by(snapshot, outputs), store)
-    return content, models
+    # A slide that shows nothing gets no separator.
+    shown = {id for id, code, output, stdout in content if code or output or stdout}
+    slides = {
+        id: "fragment" if kinds[id] == "fragment" else "slide"
+        for id in shown
+        if kinds.get(id) in ("slide", "sub-slide", "fragment")
+    }
+    return content, models, slides
 
 
 _PARAGRAPH = re.compile(r'<(?:p|span class="paragraph")>(.*?)</(?:p|span)>', re.S)
@@ -219,6 +259,7 @@ def _render(
     bundle: str,
     content,
     models: str,
+    slides: dict[str, str],
     *,
     nav: list[Node],
 ) -> str:
@@ -230,6 +271,7 @@ def _render(
         title=page.title.lstrip("# "),
         name=page.path.name,
         content=content,
+        slides=slides,
         bundle=bundle if uses_elements else "",
         models=models,
         nav=nav,
@@ -258,9 +300,9 @@ def build_site(
     bundle = mw.elements_bundle_html(store, ELEMENTS_BUNDLE)
     parents = _parents(root)
     pages = [(page, *_content(page, store)) for page in _pages(root)]
-    internal = {page.href: _preview(page, content) for page, content, _ in pages}
+    internal = {page.href: _preview(page, content) for page, content, _, _ in pages}
     written = []
-    for page, content, models in pages:
+    for page, content, models, slides in pages:
         if previews:
             content = [
                 (id, code, output and previews.annotate(output, internal), stdout)
@@ -269,7 +311,9 @@ def build_site(
         output = dest / page.url
         output.parent.mkdir(parents=True, exist_ok=True)
         nav = _nav(page, root, parents)
-        output.write_text(_render(page, template, bundle, content, models, nav=nav))
+        output.write_text(
+            _render(page, template, bundle, content, models, slides, nav=nav)
+        )
         written.append(output)
     return written
 

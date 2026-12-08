@@ -1,0 +1,775 @@
+{
+ "version": "1",
+ "metadata": {
+  "marimo_version": "0.26.0"
+ },
+ "cells": [
+  {
+   "id": "Hbol",
+   "code_hash": "3ab88eabc39e375de9283bffd9ae2e03",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "MJUe",
+   "code_hash": "445d34200faaa765e12c883f77b4598f",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='MJUe-0' random-id='010dce95-c3fe-a89c-e95b-9bcacbc576d1'><marimo-anywidget data-initial-value='{&quot;model_id&quot;:&quot;7b1431717a7e4b258cbad7c4e11fd573&quot;}' data-label='null' data-model-id='&quot;7b1431717a7e4b258cbad7c4e11fd573&quot;'></marimo-anywidget></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "vblA",
+   "code_hash": "b4be4a24a82dbb10503dbb3c629b5a68",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<pre class='text-xs'>PosixPath(&#x27;/var/mnt/data/Proj/marimo-website/pages/intrinsic_scale_free/title.excalidraw&#x27;)</pre>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "bkHC",
+   "code_hash": "d60702b91df0cbf34845eaa91be5910e",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"scale-free-distributions-scale-free-distributions-everywhere\">Scale-free distributions. Scale-free distributions EVERYWHERE.</h2>\n<ul>\n<li>Frequency of <strong>words</strong> in English</li>\n<li><strong>Population</strong> in cities</li>\n<li>Number of <strong>citations</strong> of papers</li>\n<li>Number of <strong>friends</strong> on social platforms</li>\n<li>Number of dependencies of a <strong>library</strong></li>\n<li>etc, etc.</li>\n</ul>\n<span class=\"paragraph\"><strong>But why</strong>?</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "lEQa",
+   "code_hash": "e5c5e0ed6ac8ca40ec47bc2008ebf99c",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: flex-start;align-items: center;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='lEQa-0' random-id='3265ea79-b6e2-a87e-7e67-cbc4f2a9d31b'><marimo-anywidget data-initial-value='{&quot;model_id&quot;:&quot;4957bb033baf42538e7da8dc466408a1&quot;}' data-label='null' data-model-id='&quot;4957bb033baf42538e7da8dc466408a1&quot;'></marimo-anywidget></marimo-ui-element><div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: center;flex-wrap: nowrap;gap: 0rem'><div><span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"preferential-attachment-barabasi-albert\">Preferential attachment (Barabasi-Albert)</h2>\n<ul>\n<li>start with <marimo-tex class=\"arithmatex\">||(m_0||)</marimo-tex> nodes</li>\n<li>at each step <marimo-tex class=\"arithmatex\">||(t||)</marimo-tex>, look at the degree</li>\n<li>connect a new node with <marimo-tex class=\"arithmatex\">||(m||)</marimo-tex> old nodes, each with probability <marimo-tex class=\"arithmatex\">||(\\propto k_i||)</marimo-tex> </li>\n</ul>\n<span class=\"paragraph\">\u27a1\ufe0f <marimo-tex class=\"arithmatex\">||(P(k) \\propto k^{-3}||)</marimo-tex></span></span></div></div></div>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "PKri",
+   "code_hash": "d3c27b363d560616e1865e075458831f",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">What about this scale-free distributions: the <strong>number of emails</strong> ?</span>\n<span class=\"paragraph\">The paper claims B-A is not <em><strong>realist</strong></em>. Can you guess why?</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Xref",
+   "code_hash": "0b40a6a15b7fa77f5033632c85913939",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<span class=\"paragraph\">Degree is <strong>hidden</strong></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "SFPL",
+   "code_hash": "d1bb28dfb1286f9c34b0575347fd7521",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='SFPL-0' random-id='c978db37-6bf1-a8e5-6da8-97a957ac80f9'><marimo-anywidget data-initial-value='{&quot;model_id&quot;:&quot;4dc7052f96bd4d7c97d138dd0ee9515b&quot;}' data-label='null' data-model-id='&quot;4dc7052f96bd4d7c97d138dd0ee9515b&quot;'></marimo-anywidget></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "BYtC",
+   "code_hash": "656f1f25986b6a81305286f674a31bcf",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<pre class='text-xs'>PosixPath(&#x27;/var/mnt/data/Proj/marimo-website/pages/intrinsic_scale_free/causal.excalidraw&#x27;)</pre>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "RGSE",
+   "code_hash": "c874221dea53daa8c244b5ec739d960c",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"content\">Content</h1>\n<ol>\n<li><strong>Context</strong>: proposing a more realist model (where degree can't be ovserved)</li>\n<li>Introduction of the model: <strong>fitness</strong></li>\n<li>A more complex attachment rule</li>\n<li>Proof time!</li>\n<li>Application: Italian cities wiki</li>\n<li>Differences in topology</li>\n<li>Discussion</li>\n</ol></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Kclp",
+   "code_hash": "827c67118526dc9eed8e93012a639130",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "emfo",
+   "code_hash": "14b9dc791b4bbd0f89292ed623f35fe5",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"context\">Context</h1></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Hstk",
+   "code_hash": "272f4674c90d2404ac177b5dac148066",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='Hstk-0' random-id='00b7da0e-2e33-6fe8-b90d-74dfcb31d6e3'><marimo-anywidget data-initial-value='{&quot;model_id&quot;:&quot;8379d2bbb22e457fb0fc614404760026&quot;}' data-label='null' data-model-id='&quot;8379d2bbb22e457fb0fc614404760026&quot;'></marimo-anywidget></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "nWHF",
+   "code_hash": "9373bc23cb64a427063cb17e9015e064",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<pre class='text-xs'>PosixPath(&#x27;/var/mnt/data/Proj/marimo-website/pages/intrinsic_scale_free/realism.excalidraw&#x27;)</pre>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "iLit",
+   "code_hash": "5635108c44420fef8f56bc74bc4e75f3",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"idea-fitness\">Idea: fitness</h1>\n<span class=\"paragraph\">Each node gets a fitness <marimo-tex class=\"arithmatex\">||(x_i \\in \\mathbb R||)</marimo-tex></span>\n<ul>\n<li>Each node fitness is independent and follows the same distribution <marimo-tex class=\"arithmatex\">||(\\rho||)</marimo-tex></li>\n<li>Draw an edge between <marimo-tex class=\"arithmatex\">||(i||)</marimo-tex> and <marimo-tex class=\"arithmatex\">||(j||)</marimo-tex> acoording to <marimo-tex class=\"arithmatex\">||(x_i||)</marimo-tex> and <marimo-tex class=\"arithmatex\">||(x_j||)</marimo-tex></li>\n<li><marimo-tex class=\"arithmatex\">||(\\mathbb P(A_{ij}) = f(x_i, x_j)||)</marimo-tex> where f is increasing in both arguments</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "ZHCJ",
+   "code_hash": "b742109fe860dc4ea8a8e562f6eabb4e",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<span class=\"paragraph\">Simplest <marimo-tex class=\"arithmatex\">||(f||)</marimo-tex> to choose:\n<marimo-tex class=\"arithmatex\">||(P(A_{ij}) \\propto x_i \\cdot x_j||)</marimo-tex></span>\n<span class=\"paragraph\">Rings a bell?</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "ROlb",
+   "code_hash": "a3f4cacfccb1878dd713d03891f1f027",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<span class=\"paragraph\"><marimo-tex class=\"arithmatex\">||(P(A_{ij}) \\propto k_i k_j||)</marimo-tex></span>\n<span class=\"paragraph\">The probability of an edge in a configuration model.</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "qnkX",
+   "code_hash": "8787d15b227035be193409e7f4c76723",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">If the probability of an edge is: <marimo-tex class=\"arithmatex\">||(P(A_{ij}) = \\dfrac{x_i \\cdot x_j}{x_M^2}||)</marimo-tex></span>\n<span class=\"paragraph\">Then we have:</span>\n<div class=\"admonition note\">\n<span class=\"admonition-title\">Note</span>\n<marimo-tex class=\"arithmatex\">||[ \\begin{align}\np(k) &amp;=\n\\dfrac{x_M^2}{N \\langle x \\rangle} \\rho \\left(\\frac{x^2M}{N\\langle x \\rangle}k\\right) \\\\\n&amp;\\propto \\rho \\left(\\frac{x^2M}{N\\langle x \\rangle}k\\right) \\\\\n\\end{align}||]</marimo-tex></div></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "TqIu",
+   "code_hash": "d7723769e4a82f4dd4c6ad86efb98b34",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>The degree follows the same distribution as the fitness</strong></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Vxnm",
+   "code_hash": "a450cf583fe63c6cf9d6dc0d1ceb8fe9",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "DnEU",
+   "code_hash": "0b8cd9e3dc0fc272bb2fdf4e1f1dfb6b",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-between;align-items: center;flex-wrap: nowrap;gap: 0.5rem'><div style='flex: 1'><marimo-mime-renderer data-mime='&quot;application/vnd.marimo+mimebundle&quot;' data-data='&quot;{&#92;&quot;image/png&#92;&quot;: &#92;&quot;./@file/c70e7091a55c117ef89eb97be3469d3b.png&#92;&quot;, &#92;&quot;__metadata__&#92;&quot;: {&#92;&quot;image/png&#92;&quot;: {&#92;&quot;width&#92;&quot;: 548, &#92;&quot;height&#92;&quot;: 434}}}&quot;'></marimo-mime-renderer></div><div style='flex: 1'><figure style='display: flex; flex-direction: column;'><img src='./@file/fe435ae84b8b61f760e13a1447b3f50c.png' /><figcaption style='color: var(--muted-foreground); text-align: center; margin-top: 0.5rem;'>The paper's figure</figcaption></figure></div></div>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "ulZA",
+   "code_hash": "9284e96bec7a7c47e9a35ea9c69df951",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Very noisy...</span>\n<span class=\"paragraph\">Let's run the experiment 10 times and compute the average for each <marimo-tex class=\"arithmatex\">||(k||)</marimo-tex></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "ecfG",
+   "code_hash": "5db02d939d213c8c329b574bc03d69e7",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<div style='display: flex;flex: 1;flex-direction: row;justify-content: space-between;align-items: center;flex-wrap: nowrap;gap: 0.5rem'><div style='flex: 1'><marimo-mime-renderer data-mime='&quot;application/vnd.marimo+mimebundle&quot;' data-data='&quot;{&#92;&quot;image/png&#92;&quot;: &#92;&quot;./@file/a5633ef62cd999b27659fab154caa6eb.png&#92;&quot;, &#92;&quot;__metadata__&#92;&quot;: {&#92;&quot;image/png&#92;&quot;: {&#92;&quot;width&#92;&quot;: 548, &#92;&quot;height&#92;&quot;: 434}}}&quot;'></marimo-mime-renderer></div><div style='flex: 1'><figure style='display: flex; flex-direction: column;'><img src='./@file/fe435ae84b8b61f760e13a1447b3f50c.png' /><figcaption style='color: var(--muted-foreground); text-align: center; margin-top: 0.5rem;'>The paper's figure</figcaption></figure></div></div>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Pvdt",
+   "code_hash": "cf89c83bc299cafcbdd9507706e2df29",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"a-more-complex-attachment-rule\">A more complex attachment rule</h1></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "ZBYS",
+   "code_hash": "2aa214acfd74728b82ce9a322e4e1cfd",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Fitness: <marimo-tex class=\"arithmatex\">||(\\rho(x) = e^{-x}||)</marimo-tex></span>\n<span class=\"paragraph\">Linking rule: <marimo-tex class=\"arithmatex\">||(\\mathbb P(A_{ij}) = \\begin{cases} 1 \\text{ if } x_i + x_j \\geq z \\\\ 0 \\text{ otherwise } \\end{cases}||)</marimo-tex></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "aLJB",
+   "code_hash": "3f79049e8017f5d887193c1ac29038fd",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Analogy: each player counts a series of tails \ud83e\ude99 (<marimo-tex class=\"arithmatex\">||(p = 2^{-n-1}||)</marimo-tex>)</span>\n<span class=\"paragraph\">Then, two players meet if their sum of tails is greater than <marimo-tex class=\"arithmatex\">||(10||)</marimo-tex>.</span>\n<span class=\"paragraph\">Result: <marimo-tex class=\"arithmatex\">||(p(k) \\propto k^{-2}||)</marimo-tex></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "nHfw",
+   "code_hash": "c5a6298a011f0109664bff0d0c3a6062",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "xXTn",
+   "code_hash": "939be3a69baf796eb8efde24aca1ff12",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/933e6f382c8664644c57edb12006e79b.png\", \"__metadata__\": {\"image/png\": {\"width\": 950, \"height\": 328}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "AjVT",
+   "code_hash": "1443ea59a2508968c3fed28bd34a6804",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/054a99761f45aa158d0554f2abc2db61.png\", \"__metadata__\": {\"image/png\": {\"width\": 550, \"height\": 395}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "pHFh",
+   "code_hash": "fc47d51526eeac929b914aa6f9f5320d",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"proof-time-on-the-board\">Proof time (on the board)</h1>\n<ul>\n<li><marimo-tex class=\"arithmatex\">||(\\dfrac{x_M^2}{N \\langle x \\rangle} \\rho \\left(\\frac{x^2M}{N\\langle x \\rangle}k\\right)||)</marimo-tex></li>\n<li>the more general version</li>\n<li><marimo-tex class=\"arithmatex\">||(p(k) = k^{-2}||)</marimo-tex> for the exponential process</li>\n<li>bounding the connectivity</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "NCOB",
+   "code_hash": "8cfe096adfb8644789131f6a53ac66bf",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<img src='public/screenshot_math.png' style='height: 500px' />"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "aqbW",
+   "code_hash": "d1487446319108be42a4a0db7afbc764",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"application-italian-cities-on-wikipedia\">Application: Italian cities on Wikipedia</h1>\n<span class=\"paragraph\">This part is not based on the paper</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "TRpd",
+   "code_hash": "67b2fae6529897c8b3ebc0a3b2bdc275",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='TRpd-0' random-id='39016a10-41e3-a50e-8761-89a7113363c5'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Index0&#92;&quot;:4719,&#92;&quot;istat&#92;&quot;:&#92;&quot;058091&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;H501&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Roma&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q220&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Roma&#92;&quot;,&#92;&quot;population&#92;&quot;:2743851,&#92;&quot;area_km2&#92;&quot;:1287.36,&#92;&quot;lat&#92;&quot;:41.893055555,&#92;&quot;lon&#92;&quot;:12.482777777,&#92;&quot;province&#92;&quot;:&#92;&quot;Roma&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;RM&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Lazio&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Centro&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:246400,&#92;&quot;pageviews_60d&#92;&quot;:101338,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:1771,&#92;&quot;istat&#92;&quot;:&#92;&quot;015146&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;F205&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Milano&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q490&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Milano&#92;&quot;,&#92;&quot;population&#92;&quot;:1363093,&#92;&quot;area_km2&#92;&quot;:181.67,&#92;&quot;lat&#92;&quot;:45.466944444,&#92;&quot;lon&#92;&quot;:9.19,&#92;&quot;province&#92;&quot;:&#92;&quot;Milano&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;MI&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Lombardia&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Nord-ovest&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:241782,&#92;&quot;pageviews_60d&#92;&quot;:72094,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:5104,&#92;&quot;istat&#92;&quot;:&#92;&quot;063049&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;F839&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Napoli&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q2634&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Napoli&#92;&quot;,&#92;&quot;population&#92;&quot;:901747,&#92;&quot;area_km2&#92;&quot;:119.02,&#92;&quot;lat&#92;&quot;:40.835833333,&#92;&quot;lon&#92;&quot;:14.248611111,&#92;&quot;province&#92;&quot;:&#92;&quot;Napoli&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;NA&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Campania&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Sud&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:265690,&#92;&quot;pageviews_60d&#92;&quot;:54007,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:267,&#92;&quot;istat&#92;&quot;:&#92;&quot;001272&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;L219&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Torino&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q495&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Torino&#92;&quot;,&#92;&quot;population&#92;&quot;:856087,&#92;&quot;area_km2&#92;&quot;:130.01,&#92;&quot;lat&#92;&quot;:45.079166666,&#92;&quot;lon&#92;&quot;:7.676111111,&#92;&quot;province&#92;&quot;:&#92;&quot;Torino&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;TO&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Piemonte&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Nord-ovest&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:193172,&#92;&quot;pageviews_60d&#92;&quot;:47069,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:6595,&#92;&quot;istat&#92;&quot;:&#92;&quot;082053&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;G273&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Palermo&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q2656&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Palermo&#92;&quot;,&#92;&quot;population&#92;&quot;:624618,&#92;&quot;area_km2&#92;&quot;:160.59,&#92;&quot;lat&#92;&quot;:38.115658055,&#92;&quot;lon&#92;&quot;:13.361261944,&#92;&quot;province&#92;&quot;:&#92;&quot;Palermo&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;PA&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Sicilia&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Isole&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:193774,&#92;&quot;pageviews_60d&#92;&quot;:34641,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:1265,&#92;&quot;istat&#92;&quot;:&#92;&quot;010025&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;D969&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Genova&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q1449&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Genova&#92;&quot;,&#92;&quot;population&#92;&quot;:567362,&#92;&quot;area_km2&#92;&quot;:240.29,&#92;&quot;lat&#92;&quot;:44.407222222,&#92;&quot;lon&#92;&quot;:8.933888888,&#92;&quot;province&#92;&quot;:&#92;&quot;Genova&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;GE&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Liguria&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Nord-ovest&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:158618,&#92;&quot;pageviews_60d&#92;&quot;:34253,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:3833,&#92;&quot;istat&#92;&quot;:&#92;&quot;037006&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;A944&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Bologna&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q1891&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Bologna&#92;&quot;,&#92;&quot;population&#92;&quot;:391806,&#92;&quot;area_km2&#92;&quot;:140.86,&#92;&quot;lat&#92;&quot;:44.493888888,&#92;&quot;lon&#92;&quot;:11.342777777,&#92;&quot;province&#92;&quot;:&#92;&quot;Bologna&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;BO&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Emilia-Romagna&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Nord-est&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:193869,&#92;&quot;pageviews_60d&#92;&quot;:37718,&#92;&quot;pageviews_60d_days&#92;&quot;:59},{&#92;&quot;Index0&#92;&quot;:4220,&#92;&quot;istat&#92;&quot;:&#92;&quot;048017&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;D612&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Firenze&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q2044&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Firenze&#92;&quot;,&#92;&quot;population&#92;&quot;:360603,&#92;&quot;area_km2&#92;&quot;:102.32,&#92;&quot;lat&#92;&quot;:43.771388888,&#92;&quot;lon&#92;&quot;:11.254166666,&#92;&quot;province&#92;&quot;:&#92;&quot;Firenze&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;FI&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Toscana&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Centro&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:174174,&#92;&quot;pageviews_60d&#92;&quot;:34266,&#92;&quot;pageviews_60d_days&#92;&quot;:60},{&#92;&quot;Index0&#92;&quot;:5878,&#92;&quot;istat&#92;&quot;:&#92;&quot;072006&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;A662&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Bari&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q3519&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Bari&#92;&quot;,&#92;&quot;population&#92;&quot;:315985,&#92;&quot;area_km2&#92;&quot;:117.39,&#92;&quot;lat&#92;&quot;:41.125277777,&#92;&quot;lon&#92;&quot;:16.866666666,&#92;&quot;province&#92;&quot;:&#92;&quot;Bari&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;BA&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Puglia&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Sud&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:132174,&#92;&quot;pageviews_60d&#92;&quot;:24521,&#92;&quot;pageviews_60d_days&#92;&quot;:60},{&#92;&quot;Index0&#92;&quot;:6832,&#92;&quot;istat&#92;&quot;:&#92;&quot;087015&#92;&quot;,&#92;&quot;belfiore&#92;&quot;:&#92;&quot;C351&#92;&quot;,&#92;&quot;name&#92;&quot;:&#92;&quot;Catania&#92;&quot;,&#92;&quot;qid&#92;&quot;:&#92;&quot;Q1903&#92;&quot;,&#92;&quot;wiki_title&#92;&quot;:&#92;&quot;Catania&#92;&quot;,&#92;&quot;population&#92;&quot;:296349,&#92;&quot;area_km2&#92;&quot;:182.9,&#92;&quot;lat&#92;&quot;:37.502669444,&#92;&quot;lon&#92;&quot;:15.087269444,&#92;&quot;province&#92;&quot;:&#92;&quot;Catania&#92;&quot;,&#92;&quot;province_code&#92;&quot;:&#92;&quot;CT&#92;&quot;,&#92;&quot;region&#92;&quot;:&#92;&quot;Sicilia&#92;&quot;,&#92;&quot;macroarea&#92;&quot;:&#92;&quot;Isole&#92;&quot;,&#92;&quot;capoluogo&#92;&quot;:true,&#92;&quot;page_len&#92;&quot;:187644,&#92;&quot;pageviews_60d&#92;&quot;:25426,&#92;&quot;pageviews_60d_days&#92;&quot;:60}&#93;&quot;' data-total-rows='7896' data-total-columns='17' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;istat&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;belfiore&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;name&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;qid&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;wiki_title&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;population&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;area_km2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;lat&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;lon&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;province&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;province_code&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;region&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;macroarea&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;capoluogo&quot;,&#91;&quot;boolean&quot;,&quot;bool&quot;&#93;&#93;,&#91;&quot;page_len&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;pageviews_60d&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;pageviews_60d_days&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Index0&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "TXez",
+   "code_hash": "56fa78346749caf904d35436044dc91a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<marimo-ui-element object-id='TXez-0' random-id='8b1585f2-e7f2-1e59-62bd-4a4256504f45'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100015&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q100165&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100015&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q628&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100016&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q6237&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:4},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100016&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q628&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100018&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q101229&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100018&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q101663&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100018&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q99961&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:1},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100036&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q100038&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:2},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100038&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q100036&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:4},{&#92;&quot;source_qid&#92;&quot;:&#92;&quot;Q100038&#92;&quot;,&#92;&quot;target_qid&#92;&quot;:&#92;&quot;Q100040&#92;&quot;,&#92;&quot;n_mentions&#92;&quot;:2}&#93;&quot;' data-total-rows='48165' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;source_qid&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;target_qid&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;n_mentions&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "dNNg",
+   "code_hash": "5c8aa91344519df552adcf164fa03804",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">What can we use as <em><strong>fitness</strong></em>?</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "yCnT",
+   "code_hash": "0d82486e5108ff4492db63284d070aa7",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Population!</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "wlCL",
+   "code_hash": "1e9f343568f36385ec3a7d7c0bb7d150",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "kqZH",
+   "code_hash": "41abe30ebd046acb72d4f23d33a26834",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "wAgl",
+   "code_hash": "a5acf701da57bc8a702ea81e180592d8",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/6c1d9e2788b139498f7583b984f6b735.png\", \"__metadata__\": {\"image/png\": {\"width\": 578, \"height\": 456}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "rEll",
+   "code_hash": "515722dfaea736cd1b4f5ffbce0fa16c",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='rEll-0' random-id='c1d508ef-ad3a-1684-1ac6-622a42184fc1'><marimo-slider data-initial-value='3800' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003ealpha&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='1' data-stop='10000' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='rEll-1' random-id='bc6e45cf-f5e2-b1f4-62f9-de0cd7d5ab48'><marimo-slider data-initial-value='2.5' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003egamma&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='2' data-stop='3' data-step='0.1' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element></div>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "dGlV",
+   "code_hash": "80ad9de64498df519278083eec5d8ed6",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/9d0fc057596be756505b0c602d0c27c5.png\", \"__metadata__\": {\"image/png\": {\"width\": 1244, \"height\": 394}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "SdmI",
+   "code_hash": "6ade71d8d59f17479415cf792597b7ec",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/20541115f44d00cd7ca8424cee8ddeb2.png\", \"__metadata__\": {\"image/png\": {\"width\": 1236, \"height\": 394}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "lgWD",
+   "code_hash": "9987d8d0fc2781f51036e34c450b8562",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/74cf59227d3357fc4a152d74db4371cc.png\", \"__metadata__\": {\"image/png\": {\"width\": 1236, \"height\": 394}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "yOPj",
+   "code_hash": "5763df9d23c7fcd927cf0738a7442458",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Modeling choices:</span>\n<ol>\n<li>Out-degree depends on page length (longer page, more links).</li>\n<li>In-degree depends on population.</li>\n<li>The fitness is a power law of the observed quantities, plus a delta</li>\n</ol>\n<marimo-tex class=\"arithmatex\">||[P(A_{ij}) \\propto (c + L_i^\\beta) \\cdot (d + x_j^\\gamma)||]</marimo-tex></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "fwwy",
+   "code_hash": "1786a55272b141b2a21b29e681e7f6cd",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>fitting the values</strong>:</span>\n<marimo-tex class=\"arithmatex\">||[P(A=a \\mid c, \\beta, d, \\gamma) = \\prod_{i \\neq j}\\left[K(c+L_i^\\beta)(d + x_j^\\gamma)\\right]^{a_{i,j}}\\left [ 1 - K(c+L_i^\\beta)(d + x_j^\\gamma) \\right ]^{1-a_{i, j}}||]</marimo-tex><span class=\"paragraph\">Then, compute log-likelihood and maximise with <code>scipy</code></span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "LJZf",
+   "code_hash": "34e81c4177bb93c86439540f00948052",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "urSm",
+   "code_hash": "64feabfcbaa773ff75d0cb2e0eeeb21c",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><table>\n<thead>\n<tr>\n<th>parameter</th>\n<th>value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(c||)</marimo-tex></td>\n<td>0</td>\n</tr>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(\\beta||)</marimo-tex></td>\n<td>0.77</td>\n</tr>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(d||)</marimo-tex></td>\n<td>5.47e+03</td>\n</tr>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(\\gamma||)</marimo-tex></td>\n<td>1.00</td>\n</tr>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(K||)</marimo-tex></td>\n<td>2.92e-11</td>\n</tr>\n<tr>\n<td><marimo-tex class=\"arithmatex\">||(\\max p_{ij}||)</marimo-tex></td>\n<td>1.26</td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\"><marimo-tex class=\"arithmatex\">||(\\max p_{i, j} &gt; 1||)</marimo-tex>:  needs clipping</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "jxvo",
+   "code_hash": "0025b24d9e166062e2e1c5a5496f0143",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "mWxS",
+   "code_hash": "58e05e14c2ec2d2d1ec534093b809152",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "\n<style>\n.deg { border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; margin: auto; }\n.deg th, .deg td { padding: 6px 14px; }\n.deg thead th { font-weight: 600; border-bottom: 1px solid #ccc; }\n.deg thead tr:first-child th { font-size: 17px; }\n.deg .grp { border-left: 1px solid #ccc; }\n.deg .city { text-align: left; padding-right: 24px; }\n.deg .real { text-align: right; }\n.deg .sim { text-align: right; opacity: 0.75; }\n.deg tbody tr:nth-child(odd) { background: rgba(127, 127, 127, 0.07); }\n.deg tbody tr.sep td { border-top: 1px solid #ccc; }\n</style>\n<table class='deg'><thead><tr><th class='city' rowspan='2'>city</th><th class='grp' colspan='2'>k<sub>in</sub></th><th class='grp' colspan='2'>k<sub>out</sub></th><th class='grp' colspan='2'>k<sup>(2)</sup><sub>in</sub></th><th class='grp' colspan='2'>k<sup>(2)</sup><sub>out</sub></th></tr><tr><th class='grp real'>real</th><th class='sim'>sim</th><th class='grp real'>real</th><th class='sim'>sim</th><th class='grp real'>real</th><th class='sim'>sim</th><th class='grp real'>real</th><th class='sim'>sim</th></tr></thead><tbody><tr><td class='city'>Roma</td><td class='grp real'>778</td><td class='sim'>1268</td><td class='grp real'>12</td><td class='sim'>30</td><td class='grp real'>4206</td><td class='sim'>4762</td><td class='grp real'>186</td><td class='sim'>270</td></tr><tr><td class='city'>Milano</td><td class='grp real'>766</td><td class='sim'>683</td><td class='grp real'>42</td><td class='sim'>40</td><td class='grp real'>3684</td><td class='sim'>3787</td><td class='grp real'>509</td><td class='sim'>323</td></tr><tr><td class='city'>Napoli</td><td class='grp real'>399</td><td class='sim'>432</td><td class='grp real'>25</td><td class='sim'>41</td><td class='grp real'>3254</td><td class='sim'>2610</td><td class='grp real'>240</td><td class='sim'>377</td></tr><tr><td class='city'>Torino</td><td class='grp real'>341</td><td class='sim'>410</td><td class='grp real'>50</td><td class='sim'>36</td><td class='grp real'>3237</td><td class='sim'>2706</td><td class='grp real'>453</td><td class='sim'>373</td></tr><tr><td class='city'>Palermo</td><td class='grp real'>167</td><td class='sim'>295</td><td class='grp real'>25</td><td class='sim'>27</td><td class='grp real'>1255</td><td class='sim'>2749</td><td class='grp real'>259</td><td class='sim'>240</td></tr><tr class='sep'><td class='city'>San Michele di Serino</td><td class='grp real'>3</td><td class='sim'>6</td><td class='grp real'>0</td><td class='sim'>3</td><td class='grp real'>42</td><td class='sim'>29</td><td class='grp real'>0</td><td class='sim'>38</td></tr><tr><td class='city'>Golfo Aranci</td><td class='grp real'>5</td><td class='sim'>6</td><td class='grp real'>7</td><td class='sim'>5</td><td class='grp real'>120</td><td class='sim'>76</td><td class='grp real'>132</td><td class='sim'>59</td></tr><tr><td class='city'>Pozzomaggiore</td><td class='grp real'>3</td><td class='sim'>9</td><td class='grp real'>12</td><td class='sim'>10</td><td class='grp real'>5</td><td class='sim'>174</td><td class='grp real'>58</td><td class='sim'>59</td></tr><tr><td class='city'>Vallata</td><td class='grp real'>6</td><td class='sim'>5</td><td class='grp real'>2</td><td class='sim'>10</td><td class='grp real'>10</td><td class='sim'>49</td><td class='grp real'>5</td><td class='sim'>100</td></tr><tr><td class='city'>Salandra</td><td class='grp real'>10</td><td class='sim'>4</td><td class='grp real'>6</td><td class='sim'>1</td><td class='grp real'>25</td><td class='sim'>47</td><td class='grp real'>28</td><td class='sim'>30</td></tr><tr class='sep'><td class='city'>Ingria</td><td class='grp real'>1</td><td class='sim'>4</td><td class='grp real'>2</td><td class='sim'>3</td><td class='grp real'>1</td><td class='sim'>30</td><td class='grp real'>53</td><td class='sim'>38</td></tr><tr><td class='city'>Macra</td><td class='grp real'>1</td><td class='sim'>5</td><td class='grp real'>0</td><td class='sim'>1</td><td class='grp real'>0</td><td class='sim'>11</td><td class='grp real'>0</td><td class='sim'>7</td></tr><tr><td class='city'>Pedesina</td><td class='grp real'>1</td><td class='sim'>1</td><td class='grp real'>8</td><td class='sim'>1</td><td class='grp real'>8</td><td class='sim'>4</td><td class='grp real'>26</td><td class='sim'>7</td></tr><tr><td class='city'>Rocca de' Giorgi</td><td class='grp real'>4</td><td class='sim'>1</td><td class='grp real'>6</td><td class='sim'>3</td><td class='grp real'>15</td><td class='sim'>27</td><td class='grp real'>34</td><td class='sim'>21</td></tr><tr><td class='city'>Morterone</td><td class='grp real'>4</td><td class='sim'>4</td><td class='grp real'>7</td><td class='sim'>6</td><td class='grp real'>80</td><td class='sim'>16</td><td class='grp real'>49</td><td class='sim'>47</td></tr></tbody></table>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "CcZR",
+   "code_hash": "aa65999fb0f39f2272548390f6ae548f",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/plain": ""
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "YWSi",
+   "code_hash": "de62e51e50984ecf1ab5c3bfb8ff2c23",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">What about the geography?</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "zlud",
+   "code_hash": "793063790bdcfd0447d9ede2fa990164",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li>Clustering of the real graph: <code>8.48%</code></li>\n<li>Clustering of our model: <code>0.89%</code></li>\n<li>Clustering of the BA version: <code>0.8%</code></li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "tZnO",
+   "code_hash": "cf003db3a71cfd968fb80c3a8844837a",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/a363359e8edb414752a9919847a96981.png\", \"__metadata__\": {\"image/png\": {\"width\": 625, \"height\": 433}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "xvXZ",
+   "code_hash": "81bfa51a985d4a1aab2af82fe793c7e8",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Intrinsic fitness is still a <em><strong>global model</strong></em>, without geometry and communities.</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "CLip",
+   "code_hash": "fca7f0cadac90adcf1fc7a7db935f1d6",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">But \"intrinsic fitness\" beats Barab\u00e1si\u2013Albert on <strong>k-core</strong>.</span></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "YECM",
+   "code_hash": "7a8d499de1d52164bc4cbfc2491d3809",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "application/vnd.marimo+mimebundle": "{\"image/png\": \"./@file/42c0cae2a292e92d87bec4f388cd3e2b.png\", \"__metadata__\": {\"image/png\": {\"width\": 616, \"height\": 430}}}"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "cEAS",
+   "code_hash": "4e84ce9afc9c2778acb2930635f2fae6",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"summary\">Summary</h1>\n<ul>\n<li>Power-laws are universal, but simple models that cause them are <strong>rare</strong>.</li>\n<li><em>Rich get richer</em> (Barab\u00e1si\u2013Albert) was the only candidate, but sometimes it's <strong>not realist</strong>.</li>\n<li>We can use <em>Good get richer</em> (<strong>fitness</strong>) with an <strong>attachment rule</strong> to generate graphs.</li>\n<li>Very flexible framework: any fitness distribution, any attachment rule. Multiple ways to get power laws</li>\n<li>Still ignores communities</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "iXej",
+   "code_hash": "b9f7fa62b627345a1579bd7a34dbd749",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"discussion\">Discussion</h1>\n<ul>\n<li>The paper is a \"Letter\", a proof of concept. Short and very few experiments</li>\n<li>They do not compare their results to real graphs (ex: clustering)</li>\n<li>\n<blockquote>\n<span class=\"paragraph\">In a future publication we will explore, in a more systematic way, the necessary and sufficient conditions for the fitness distribution and attaching rule under which well-behaved SF networks are generated.</span>\n</blockquote>\n</li>\n<li>In reality, real processes have both a \"rich get richer\" and \"good get richer\" behaviour.<ul>\n<li>\n<blockquote>\n<span class=\"paragraph\">Bianconi &amp; Barab\u00e1si (2001), \"Competition and multiscaling in evolving networks\"</span>\n</blockquote>\n</li>\n</ul>\n</li>\n</ul></span>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "EJmg",
+   "code_hash": "73ae435b925527e3036e60d7b4cd9d64",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<span class=\"paragraph\"><em>The end</em></span></span>"
+     }
+    }
+   ],
+   "console": []
+  }
+ ]
+}

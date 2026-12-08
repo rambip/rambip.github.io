@@ -6,7 +6,7 @@
  "cells": [
   {
    "id": "setup",
-   "code_hash": "e68e11492bb88c3006337a756b7c33d3",
+   "code_hash": "316f8261dfaf8722260fdd43c2eff383",
    "outputs": [
     {
      "type": "data",
@@ -90,6 +90,19 @@
      "type": "data",
      "data": {
       "text/html": "<a href=\"/rubiks.py.html\">Rubik's cube emulation in 10 lines of numpy</a>"
+     }
+    }
+   ],
+   "console": []
+  },
+  {
+   "id": "Xref",
+   "code_hash": "a71e1ab663458350fef1153a1eaebfdb",
+   "outputs": [
+    {
+     "type": "data",
+     "data": {
+      "text/html": "<a href=\"/intrinsic_scale_free.html\">Scale-free networks from intrinsic fitness</a>"
      }
     }
    ],

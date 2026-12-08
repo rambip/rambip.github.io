@@ -282,6 +282,25 @@ pre:not(.stdout) {
     white-space: pre-wrap;
 }
 
+/* Notebooks with a slides layout: each slide after the first is set apart by
+   a light rule. */
+.cell.slide ~ .cell.slide {
+    margin-top: 4em;
+    padding-top: 2.5em;
+    border-top: 1px solid var(--rule);
+}
+/* A fragment reads as the rest of its slide: no rule or gap before it. */
+.cell.fragment > .cell-output {
+    margin-top: 0;
+}
+.cell.fragment > .cell-output > .markdown > hr:first-child {
+    display: none;
+}
+.cell.slide > .cell-output > :first-child h1:first-child,
+.cell.slide > .cell-output > :first-child h2:first-child {
+    margin-top: 0;
+}
+
 /* ---- From root-site: the /ai pages and link previews ---- */
 
 img {
